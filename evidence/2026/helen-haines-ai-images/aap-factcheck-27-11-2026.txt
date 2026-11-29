@@ -1,0 +1,30 @@
+AAP FactCheck, George Driver, 27 November 2026
+https://www.aap.com.au/factcheck/ai-images-of-double-amputee-mp-spread-by-disinformation-pages/
+
+Headline: AI images of double-amputee MP spread by disinformation pages
+
+WHAT WAS CLAIMED
+Posts include genuine images and quotes from Helen Haines MP following her hospitalisation.
+
+OUR VERDICT
+False. The images are AI-generated and the quotes are fabricated.
+
+This text extract is the receipt for the card. The AI-generated images described in the AAP article are not reproduced here, and they are not used as card media.
+
+Verified excerpts, captured 30 November 2026:
+
+Foreign-run Facebook pages are posting AI images of Helen Haines in a wheelchair in an apparent bid to drive traffic to ad-laden websites.
+
+She released a statement on November 16, saying she was recovering in Melbourne, but has made no public appearances since the alleged attack.
+
+A November 17 post from a page called AUS Daily News includes an image that appears to show Dr Haines in a wheelchair addressing media outside the Supreme Court of Victoria.
+
+AAP FactCheck could find no credible reports that Dr Haines made this statement, and the image is AI-generated.
+
+Google's AI-image detector confirmed the image contains an invisible 'SynthID' watermark indicating it was edited or created using OpenAI's software.
+
+Despite the page's name, Facebook's transparency details show the AUS Daily News is managed by users in Vietnam.
+
+A network of similar disinformation pages has shared near-identical posts.
+
+The saved HTML of the AAP page is kept as a capture of the fact-check itself. This card does not set media, and does not display or re-host the fabricated images.

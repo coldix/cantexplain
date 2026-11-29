@@ -1,0 +1,903 @@
+#### Confidential, Impartial, Timely ISSN 1328-8091
+
+#### Key points
+
+• The Defence Legislation Amendment (Accelerating Capability and Protecting Bases) Bill 2026 (the Bill) establishes a defence capability declaration framework, a defence security zone framework and extends the oversight roles of the Inspector-General ADF (IGADF) and the Parliamentary Joint Committee on Defence (PJCD). 
+• Capability declarations will allow the Minister to facilitate defence capability activities by specifying certain declared conduct does not contravene Commonwealth, State or Territory laws and modifying how specified Commonwealth laws apply to declared conduct. 
+• Certain temporary declarations, conditions and rules would not be registered as legislative instruments where the Minister makes a statement that registration could prejudice the defence of Australia or international relations. 
+• The defence security zone framework replaces the existing arrangements regarding defence premises with a range of declared zones (ordinary, temporary, emergency, mobile and special defence zones) as well as defence areas and regulated proximity areas. 
+• Defence security officials and law enforcement officers will have a number of powers to protect these zones and areas including the capacity to take measures against uncrewed devices (drones). 
+• The oversight and scrutiny functions of the IGADF and the PJCD will be extended to cover both the defence capability and defence security zone frameworks. 
+• The PJCD has commenced a review of the Bill at the request of the Minister for Defence. A public hearing was held on 30 October 2026. 
+• The Bill was introduced into the House of Representatives on 27 October 2026 and passed on 29 October 2026. 
+
+#### Bills Digest | 13 November 2026
+
+## Defence Legislation Amendment (Accelerating Capability and Protecting
+
+## Bases) Bill 2026
+
+Parliamentary Library Bills Digest No. 27, 2026–27
+
+### Contents
+
+Purpose of the Bill ... 3 
+Structure of the Bill ... 3 
+Background ... 4 
+Policy position of non-government parties/independents ... 5 
+Coalition ... 5 
+Stakeholder views ... 5 
+Key issues and provisions ... 6 
+Schedule 1—Conduct engaged in for defence capability activities ... 6 
+Schedule 2—Defence security zones ... 15 
+Schedule 3—Oversight by Parliament and Inspector-General ADF ... 27 
+Schedule 4—Consequential amendments ... 28 
+Schedule 5—Renumbering Parts ... 28 
+Schedule 6—Contingent amendments ... 29 
+
+Date of introduction: 27 October 2026 
+House introduced in: House of Representatives 
+Portfolio: Defence 
+Commencement: Schedules 1 to 4 will commence on a single day to be fixed by 
+Proclamation or 1 April 2027, whichever is earlier. Schedule 5 will commence 
+immediately after the commencement of Schedules 1 to 4. Schedule 6 will commence 
+when Schedule 5 commences or immediately after the commencement of section 10 of 
+the Aviation Consumer Protection Bill 2026 (currently before the Senate), whichever is 
+later. However, Schedule 6 will not commence unless section 10 commences. 
+
+Links: The links to the Bill, Explanatory Memorandum (EM) and second reading speech can be found on the Bill’s home page, or through the Australian Parliament website. When Bills have been passed and have received Royal Assent, they become Acts, which can be found at the Federal Register of Legislation website. All hyperlinks in this Bills Digest are correct as of November 2026.
+
+### Purpose of the Bill
+
+The purpose of the Defence Legislation Amendment (Accelerating Capability and Protecting Bases) Bill 2026 (the Bill) is to amend the Defence Act 1903 and a range of other pieces of federal legislation to:
+
+• establish a defence capability framework to allow the Minister to make capability declarations to facilitate a range of Defence activities by limiting the application of specified laws 
+• establish a defence security zone framework to allow the Minister to declare a range of defence security zones including temporary, mobile and emergency zones and special defence security zones as well as to declare defence areas and regulated proximity areas 
+• expand the oversight functions of the Inspector-General ADF (IGADF) and the Parliamentary Joint Committee on Defence (PJCD) in relation to these reforms 
+• make a range of consequential amendments as well as minor renumbering amendments and a contingent amendment. In his second reading speech, the Assistant Minister for Defence, Peter Khalil, stated: 
+This bill modernises the legislative foundations that support Defence's capability development, 
+preparedness and security, helping implement the National Defence Strategy and AUKUS. These 
+reforms will better equip Defence to respond to increasingly complex strategic circumstances… 
+This bill provides a modern statutory framework to support defence capability development and 
+preparedness, and establishes a contemporary framework for protecting defence personnel 
+activities, capabilities and assets in Australia. 
+This bill provides clear authority to detect, identify, monitor, track and respond to drones and 
+uncrewed systems where necessary for defence security purposes. This will enable Defence to act 
+before an unauthorised system compromises sensitive information, disrupts an activity or causes 
+harm. The powers are accompanied by training, authorisation, decision-making and oversight 
+requirements. 
+Importantly, these reforms are accompanied by key statutory limitations and safeguards, including 
+enhanced independent oversight functions for the Inspector-General of the ADF, to ensure that the 
+new frameworks operate appropriately and accountably. 
+
+### Structure of the Bill
+
+The key amendments of the Bill are contained in the first 3 of the 6 schedules:
+
+• Schedule 1—Conduct engaged in for defence capability activities 
+• Schedule 2—Defence Security Zones 
+• Schedule 3—Oversight by Parliament and Inspector-General ADF 
+• Schedule 4—Consequential amendments 
+• Schedule 5—Renumbering Parts 
+
+• Schedule 6—Contingent amendments
+
+### Background
+
+Defence legislation reform 
+In 2023, a public consultation process regarding reforming Defence legislation was 
+undertaken—focusing on supporting military activities and capabilities, interoperability with 
+allies and partners, and improving the security of Australia’s military capabilities. The 
+consultation paper included consideration of initiatives to amend the domestic legal 
+framework ‘to support the full range of activities needed to generate, sustain and use Defence 
+capabilities’ (p. 8). This extended to the application of state and territory laws. It stated that 
+‘[c]ritical Defence activities will be supported by clarification of the circumstances in which 
+state and territory laws do not apply to them’ (p. 8). 
+The National Defence Strategy 
+Australia’s 2026 National Defence Strategy (NDS) recognised that Australia’s strategic 
+environment has continued to deteriorate. With increasing geopolitical competition, the 
+global rules-based order is in transition towards an era ‘likely [to] be defined more by fracture, 
+rivalry and disorder’ (p. 6). Within this context, the NDS priorities include capability 
+acquisition to implement deterrence by denial (p. 6). 
+To achieve this, Australia is developing capabilities that will allow it to hold an adversary at 
+risk at the greatest possible range. These capabilities include a nuclear-powered submarine 
+force (AUKUS Pillar I), missiles (Guided Weapons and Explosive Ordnance Enterprise) and 
+emerging military capabilities (AUKUS Pillar II), such as quantum, advanced cyber, electronic 
+warfare, undersea warfare, autonomy and artificial intelligence, hypersonics and counter 
+hypersonics. 
+On 1 December 2025, the Government announced a number of capability development and 
+delivery reforms including a consolidated Defence Delivery Agency. In July 2026, the 
+Rebuilding Defence Capability report outlined further details regarding these reforms. 
+Drones and military bases 
+There has been an increase in drone incursions at Australian Defence Force (ADF) military 
+bases, including multiple unidentified drones entering the restricted airspace over RAAF Base 
+Williamtown between 11–13 July 2026. An article in The Strategist noted that until recently, 
+only ‘designated civilian government agencies, such as the Australian Federal Police’, had the 
+‘statutory authority to use drone countermeasures under prescribed circumstances’. 
+In December 2025, regulatory amendments made via the Defence Amendment (Counter-UXS 
+measures) Regulations 2025 authorised Defence to protect its facilities and personnel from 
+drone incursions. The Government indicated that the new regulations would ‘… give authority 
+for Defence, in support of our law enforcement agencies, to detect and disable or destroy 
+drones that are suspected of posing a threat to Australian Defence Force (ADF) assets and 
+establishments’. 
+
+### Policy position of non-government parties/independents
+
+#### Coalition
+
+In the House of Representatives, Phillip Thompson MP spoke on the Bill indicating that the Coalition would support the passage of the Bill in the House and would seek its referral to the Parliamentary Joint Committee on Defence (PJCD) for a short inquiry.
+
+### Stakeholder views
+
+A range of stakeholder views were contained in submissions received by the PJCD inquiry. 
+Several submitters emphasised the significance of the Bill’s amendments and argued for an 
+extended period of parliamentary scrutiny and consultation. 
+A focus of concern was the proposed defence capability framework’s capacity for ministerial 
+declarations to exempt specified conduct from Commonwealth, State and Territory laws. 
+Submissions from the Australian Muslim Advocacy Network, Medical Association for 
+Prevention of War, Independent and Peaceful Australia Network and lawyer Rita Jabri 
+Markwell highlighted the potential for the proposed framework to undermine environmental, 
+workplace safety, cultural heritage and other legal protections. 
+Transparency, oversight and parliamentary scrutiny concerns were also raised—including 
+regarding situations where certain capability declarations would not be registered as 
+legislative instruments. For example, Professor Richard Tanter argued that requirements in 
+the Bill that information be provided to the Inspector General ADF do not ‘significantly 
+address the question of accountability to the public and the parliament’ (p. 4). 
+Civil liberties concerns were also raised including where proposed search, detention and 
+removal powers may be exercised by contractors as well as potential restrictions on 
+photography, journalism and peaceful protest (Independent and Peaceful Australia Network 
+pp 10–11). The Australian Industry Group (Ai Group) recommended an independent statutory 
+review of the proposed defence security zone framework be added. 
+Hunter Workers and the Maritime Union of Australia also emphasised that the Bill’s 
+amendments needed to maintain protected industrial rights, maritime safety regulations and 
+adequate community consultation as well as highlighting the potential impact of expanded 
+defence activities on workers and port communities (including nuclear base facilities). 
+There was broad industry support expressed for the Bill's objectives, particularly where 
+amendments may reduce regulatory burdens, support testing and capability development 
+and facilitate protective measures against drones (for example, Leidos Australia, Nova 
+Systems, Droneshield, ADAGE Innovations Australia and Ai Group). However, a number of 
+implementation issues were raised such as by Ai Group regarding the application of the 
+defence capability declaration framework to contractors (pp 5–6). 
+
+The Department of Defence characterised the Bill’s amendments as ‘essential to enable Defence to accelerate capability development and preparedness, strengthen protection of sensitive capabilities and ADF personnel’ (p. 6). Similarly, the Australian Federal Police considered the Bill would deliver critical reforms ‘to ensure that Australia’s strategic interests can continue to be protected as the criminal and national security threats become more complex, diversified and sophisticated’ (p. 2).
+
+### Key issues and provisions
+
+#### Schedule 1—Conduct engaged in for defence capability activities
+
+Part 1—Main amendments 
+Part 1 contains the main amendments regarding inserting a ministerial power to make 
+capability declarations into the Defence Act. In particular, item 3 will insert proposed 
+Part VIAA—Conduct engaged in for defence capability activities (comprising proposed 
+sections 70A to 70GW). 
+
+Key definitions
+
+Defence purpose 
+Proposed section 4B (at item 2) inserts a definition of defence purpose. These purposes are 
+listed as: 
+(a) the defence of Australia 
+(b) international relations connected with the defence of Australia, or the defence of 
+persons, places, matters or things outside Australia, including: 
+- cooperation with foreign countries, foreign authorities or international bodies; and 
+- the provision of support by, or support to, foreign countries, foreign authorities or 
+international bodies 
+(c) undertaking activities by, on behalf of, or in support of, the Defence Force with respect 
+to persons, places, matters or things outside Australia 
+(d) the performance of a function, or the exercise of a power, of the Chief of the Defence 
+Force or the Defence Force under Part IIIAAA (referring to the part of the Defence Act 
+dealing with ‘calling out’ the Defence Force to protect Australian interests) 
+(e) the provision of assistance to prepare for, respond to or recover from a natural disaster 
+or other emergency, where the nature or scale of the natural disaster or emergency 
+makes it necessary, for the benefit of the nation, for the Commonwealth, through the 
+use of special capabilities or available resources of the Defence Force or the 
+Department, to provide assistance … 
+
+The EM notes that this definition is a key element in related definitions, including identifying the purposes for which a defence capability activity may be undertaken, limiting the ‘circumstances in which the Defence Capability Framework may operate’ (p. 12).
+
+Defence capability activity 
+Proposed section 70C provides the meaning of defence capability activity. Certain 
+specified activities fall within this definition where: 
+• undertaking the activity is reasonably necessary for a defence purpose mentioned in proposed paragraphs 4B(a), (d) or (e) or 
+• the activity is undertaken for, or in connection with, a defence purpose mentioned in proposed paragraphs 4B(b) or (c). The specified activities cover a broad range of activities including generating, preparing, researching, designing, procuring, developing, building, manufacturing, testing, evaluating, storing, maintaining, transporting, sustaining or disposing of a capability. These activities can be in relation to capabilities ‘for, or of’ the Commonwealth, a foreign country, a foreign authority or an international body. In this regard, a capability includes ‘any thing used, or intended to be used, for a defence purpose’. Additionally, moving, stationing, training or preparing defence officials and foreign defence officials are also specified activities. 
+Defence official 
+Proposed section 4A (at item 2) provides a broad definition of defence official which the EM 
+states covers ‘the totality of the integrated defence workforce’ (p. 9). This extends beyond 
+Defence Force members, defence civilians, the Secretary and employees in the Department 
+of Defence to also include employees and officials ‘assisting the Department or the Defence 
+Force’ and officials of, or in a class of, ‘prescribed Commonwealth entities’. 
+Individuals engaged as consultants or contractors (and persons working on behalf of these 
+consultants or contractors) to perform services for, or supply goods to, the Department or the 
+Defence Force are also included in the definition. The Secretary or the Chief of the Defence 
+Force (CDF) will also be empowered to declare as defence officials individuals (or classes of 
+individuals) undertaking activities which support the Department or the Defence Force. Such 
+a declaration will not be a legislative instrument. 
+Foreign defence official 
+Similarly proposed section 70D provides a broad definition of foreign defence official to 
+capture foreign personnel who may participate in defence capability activities. It includes 
+members of a visiting force (or a civilian component of a visiting force) within the definitions 
+in the Defence (Visiting Forces) Act 1963 and individuals included a range of declarations 
+which can be made by the Secretary or the CDF. These declarations may be made in relation 
+to: 
+• members of the forces of a foreign country (proposed subsection 70D(2)) or 
+• members of foreign defence organisations (proposed subsection 70D(3)) with the term foreign defence organisation broadly defined in proposed subsection 70D(4). These declarations would be legislative instruments (proposed subsection 70D(6)). 
+
+The Secretary or CDF will also be able to make a declaration that specifies that individuals or class of individuals are foreign defence officials where:
+
+• the Secretary or CDF is satisfied they are representatives of a foreign country, foreign authority or international body and 
+• the Secretary or CDF has no reason to believe that the foreign country, foreign authority or international body would object to them undertaking the relevant defence capability activity in Australia. This declaration would not be a legislative instrument (proposed subsection 70D(7)). The EM states that it is ‘not appropriate’ that these declarations be legislative instruments, characterising them as ‘essentially internal Defence administrative arrangements’ (p. 16): 
+
+Publication of such declarations may reveal personal information about foreign defence officials or sensitive information relating to Defence personnel, capability activities, command and control arrangements, or Defence relationships with foreign countries, foreign authorities or international bodies. Publication may also prejudice Australia’s international relations or defence and security arrangements. The oversight functions performed by the Inspector-General ADF and Parliamentary Joint Committee on Defence will ensure that these instruments remain subject to external scrutiny.
+
+The definition of foreign defence official is relevant to limitations on declared conduct (see below). The EM notes (pp 14–15):
+
+Australia’s national defence objectives increasingly depend upon close cooperation with allies, partners and other trusted foreign organisations. Activities such as joint training, testing and evaluation, capability development, sustainment, interoperability initiatives and AUKUS-related activities frequently require defence officials to work alongside foreign partners in Australia… Modern defence cooperation increasingly involves a broader range of organisations than traditional defence ministries alone. Scientific organisations, technology agencies, capability development organisations and intelligence bodies may all contribute to defence outcomes but do not necessarily fall neatly within the ‘defence portfolio’ of other nations.
+
+Capability declarations 
+Under proposed section 70F the Minister will be able to make capability declarations. 
+These declare that specified defence capability activity is a declared defence capability 
+activity, that conduct engaged in for, or in relation to, this activity is declared conduct and 
+that either or both of the following apply: 
+• one or more Commonwealth, State or Territory laws operate, in relation to the declared conduct, subject to the provisions included in declaration 
+• one or more specified Commonwealth laws operate, in relation to the declared conduct, subject to the provisions included in the declaration. Under proposed subsection 70F(3) a capability declaration must state if it is a standing or temporary capability declaration (discussed below). 
+
+Declared conduct Proposed section 70G limits the conduct that may be specified as declared conduct under a capability declaration. The Minister must be satisfied that any impact of the conduct on persons in Australia will be reasonable and proportionate, that it is appropriate for the
+
+specified persons or entities to engage in the conduct, and that appropriate safeguards will 
+apply (proposed paragraph 70G(2)(a)). 
+Where ‘collecting, using or disclosing personal information’ is involved, a capability 
+declaration may only specify conduct if: 
+• there are capability declaration rules in relation to the conduct and the declaration and 
+• the Minister is satisfied that the purpose of the conduct is not to obtain intelligence about the capabilities, intentions or activities of any individual (proposed paragraph 70G(2)(b)). Additional limitations apply where the declared conduct involves foreign defence officials. A standing capability declaration may only specify foreign defence officials (or a class of these officials) if the Minister is satisfied it is required for the effective conduct of a defence capability activity in Australia and the defence capability activity is taking place in connection with an international agreement or arrangement to which Australia and a foreign country, a foreign authority or an international body are parties. A temporary capability declaration may only specify foreign defence officials (or a class of these officials) if the Minister is satisfied that doing so is ‘required for the effective conduct of a defence capability activity in Australia’ and the declaration is not an electronic capability declaration. The Minister must also consider revoking or amending a capability declaration, where the Minister becomes aware of ‘a material change in circumstances’that the Minister considers could, having regard to the key requirements for declared conduct (in proposed paragraph 70G(2)(a)), justify amending or revoking the declaration. 
+Excluded conduct 
+Certain conduct may not be included in a capability declaration. Proposed section 70GD 
+provides the following categories of excluded conduct: 
+• the use of force, or the threat of force, within Australia against any person 
+• the commission of a sexual offence against a law of the Commonwealth, a State or a Territory against any person 
+• the commission of any other offence against a law of the Commonwealth, a State or a Territory, other than to the extent that law is specified in the declaration in accordance with section 70GA or 70GB 
+• carrying out police functions (within the meaning of the Intelligence Services Act 2001) 
+• compelling a person to do, or refrain from doing, a thing 
+• an acquisition of an interest in land within Australia 
+• interception or access conduct or computer-related conduct, unless the declaration is an electronic capability declaration 
+• conduct engaged in by a foreign defence official outside Australia 
+• conduct of a kind prescribed by the regulations. 
+
+Non-contravention provisions and modification provisions 
+Under proposed section 70GA capability declarations may include non-contravention 
+provisions which provide that declared conduct and related matters (such as results, 
+circumstances and states of affairs): 
+• does not contravene specified State or Territory law (or specified class of laws) 
+• does not contravene specified Commonwealth law or 
+• are authorised by law for the purposes of the Privacy Act 1988. However, these non-contravention provisions may only be included if: 
+• the Minister is satisfied that including the provision will facilitate or assist the specified defence capability activity ‘to be effectively carried out’ and 
+• in the case of a specified Commonwealth law (or legislative instrument), the law or the instrument provides that a declaration may include such a non-contravention provision. An additional requirement is imposed for electronic capability declarations (see below). Similarly, proposed section 70GB provides for capability declarations to include modification provisions. These may provide for, or in relation to, the way that specified Commonwealth law operates in relation to declared conduct as well as other related matters such as results, circumstances and states of affairs. As above, the modification provisions may only be included if the Minister is satisfied: 
+• that including the provision will facilitate or assist the specified defence capability activity ‘to be effectively carried out’ and 
+• the specified Commonwealth law (or legislative instrument) provides that a declaration may include a modification provision. Effectively, the proposed non-contravention provisions provide for Commonwealth law to override States and Territory laws in relation to the declared conduct. The Commonwealth has a range of heads of legislative power outlined in section 51 of the Constitution and other provisions. In particular, the ‘defence power’ in section 51(vi) has been interpreted by the High Court as a purposive power which expands and contracts depending on the security context. In the Communist Party case, Williams J stated: 
+
+In times of peace Parliament can pass all legislation reasonably necessary to prepare for war, and it is clear, I think, that the extent of the power will increase in times of peace where the international situation is such that it can reasonably be apprehended that hostilities, especially hostilities on a large scale, are likely to break out in the near future. Further, in Thomas v Mowbray, a majority of the High Court took an expansive view of the scope of the defence power regarding measures to guard against ‘internal threats’ (in the context of considering terrorism-related ‘interim control orders’). Relevant to the Bill’s proposed non-contravention provisions, under section 122 of the Constitution the Commonwealth has a plenary legislative power to make laws for the Territories and under section 109 when a State law is inconsistent with a Commonwealth law, the Commonwealth law prevails to the extent of the inconsistency.
+
+Standing and temporary capability declarations 
+Under proposed subsection 70F(3) a capability declaration must state whether it is a 
+standing capability declaration (which has effect until repealed or revoked) or a temporary 
+capability declaration (which, unless revoked, has effect for 12 months or 6 months if an 
+electronic capability declaration). The Minister is required to have regard to a range of matters 
+including the strategic importance of the activity in making this decision. 
+The status of capability declarations as legislative instruments means they will ordinarily be 
+subject to parliamentary scrutiny and the disallowance process. However, proposed section 
+70GC provides that a temporary capability declaration may not be a legislative instrument in 
+circumstances where the Minister is satisfied that registering it could prejudice the defence 
+of Australia or the international relations of the Commonwealth. 
+The EM argues it is necessary to have ‘a mechanism permitting certain temporary 
+declarations not to be published’ (p. 25): 
+
+For example, a temporary declaration may relate to a sensitive capability trial, contain personal information, detail an activity involving a foreign partner, or identify a sensitive location where a capability activity is occurring. In such circumstances, public disclosure of the declaration could undermine the purpose of the activity, prejudice national security interests, affect Australia’s international relationships or create risks for personnel involved in the activity.
+
+In these circumstances, the Minister must include a statement in the temporary capability 
+declaration that ‘the Minister is so satisfied’ which will be given to the Inspector-General ADF 
+(proposed subsection 70GS(1)). 
+This exception for certain temporary capability declarations from registration as a legislative 
+instrument also applies to ministerial conditions made regarding these temporary capability 
+declarations and ministerial rules about capability declarations (see proposed section 70GF 
+and proposed subsection 70GH(5)). 
+Electronic capability declarations 
+There are a number of special arrangements for electronic capability declarations (ECDs). 
+These arrangements may reflect sensitivities regarding the potential overlap of ECDs with 
+Australia’s existing intelligence-gathering arrangements and sensitivities regarding privacy 
+issues. 
+ECDs are capability declarations which specify declared conduct that is interception or 
+access conduct and/or computer-related conduct. In the Bill, the meaning of these terms 
+draws from the Telecommunications (Interception and Access) Act 1979 (TIA Act) and Part 
+10.7—Computer offences in the Criminal Code Act 1995 (Criminal Code) respectively 
+(proposed sections 70GI and 70GJ). 
+ECDs also must be temporary capability declarations, with only defence officials (or a class 
+of defence officials) specified, for conduct in relation to declared defence capability activity 
+that is developing, testing or evaluating a capability or training defence officials in the use of a 
+capability (within the meaning of proposed section 70C). 
+In making an ECD, the Minister must have regard to the outcomes of any previous ECDs 
+relating to the same capability and the ECD must be in accordance with rules set by the 
+Attorney-General for ECDs. 
+
+Proposed section 70GL provides the Attorney-General may, in writing, make rules about a 
+number of matters including the kinds of conduct which may, or must not, be specified in an 
+ECD as well as consultation and notification requirements. The Attorney-General must 
+provide these rules to the Minister. These rules will not be legislative instruments but must be 
+provided to the Inspector-General ADF. 
+The Secretary must cause any information obtained or a record made as part of an ECD in the 
+possession of the Department or the Defence Force, and no longer required, to be destroyed 
+(proposed section 70GM). The Secretary must also give the Attorney-General a written 
+report within 3 months after an ECD ceases to have effect concerning the outcome of the 
+declared defence capability activity and the required destruction of information or records 
+(proposed section 70GN). 
+Use and disclosure of personal information 
+The EM notes that ‘personal information may occasionally be obtained in the course of 
+defence capability activities’ and that ‘appropriate safeguards are necessary to ensure that 
+the information remains protected and is not used or disclosed for other purposes’ ( p. 43). In 
+particular, proposed subsection 70GO(2) provides an offence where a defence official or a 
+defence consultant or contractor uses or discloses information where that use or disclosure 
+has not been authorised under proposed section 70GP. The maximum penalty for this 
+offence would be 2 years’ imprisonment or 120 penalty units ($43,680). 
+The offence would apply to ‘personal information’ which has been obtained through declared 
+conduct specified in a capability declaration, which was not lawfully intercepted information 
+or lawfully accessed information and had not already been lawfully made publicly available. 
+Proposed section 70GP provides exceptions to the offence where the use and disclosure of 
+personal information is authorised. These include where a person consents or where the 
+Minister certifies that disclosure to a Commonwealth entity, State or Territory body or a police 
+service is necessary for the investigation of a serious offence or an offence against proposed 
+Part VIAA or where necessary ‘to avoid a threat to national security’. 
+Proposed section 70GQ contains authorisations for the use and disclosure of information 
+where the above offence would not apply. These include where the use or disclosure is ‘in 
+connection with declared defence capability activity’, performing functions or exercising 
+powers under proposed Part VIAA, for the purposes of obtaining legal advice, where 
+authorised by a law of the Commonwealth or a Territory, where required by a court or tribunal, 
+or if a person reasonably believes it is ‘reasonably necessary to lessen or prevent a serious 
+threat to the life, health or safety of any individual’. 
+Ministerial conditions 
+Proposed section 70GE allows the Minister, in writing, to specify conditions which must be 
+complied with in relation to declared conduct specified in a capability declaration by persons 
+or Commonwealth entities. The conditions must be complied with irrespective of any non 
+contravention or modification provisions in the capability declaration. 
+Before specifying conditions that apply to foreign defence officials, the Minister must have 
+regard to relevant obligations under international law. 
+
+Ministerial conditions will be legislative instruments unless proposed section 70GF applies 
+which sets out special provisions for conditions relating to temporary capability declarations 
+similar to proposed section 70GC above. 
+Proposed section 70GG provides offences and civil penalties for failure to comply with 
+ministerial conditions. The first offence relates to where a person engages in declared 
+conduct subject to a condition and their reckless or negligent failure to comply with the 
+condition causes death, serious injury or serious illness to a person in Australia. In this 
+context the term ‘causes’ is defined as ‘substantially contributes’. The maximum penalty for 
+this offence is 15 years’ imprisonment. 
+The second offence contains the same components but the failure to comply with a 
+condition causes serious damage to property or the environment. This is defined as high 
+impact or wide scale damage to tangible property, or to the environment which: is 
+irreversible, has a cost of remediation exceeding (or likely to exceed) $100,000 or causes 
+‘actual or potential harm to human health or safety’. 
+The maximum penalty for this offence is 4 years’ imprisonment. 
+Finally, the civil penalty provision will apply where a defence official or defence consultant or 
+contractor intentionally engages in declared conduct and fails to comply with a condition. 
+However, the civil penalty will not apply where the person ‘has a reasonable excuse’. The 
+maximum penalty will be 60 penalty units ($21,840). 
+Ministerial rules 
+Under proposed section 70GH the Minister may make rules about the exercise of powers 
+and the performance of functions in relation to capability declarations in proposed Part 
+VIAA. 
+As with temporary capability declarations and ministerial conditions above, rules made by 
+the Minister will be legislative instruments except where the Minister is satisfied registering 
+rules could ‘prejudice the defence of Australia or the international relations of the 
+Commonwealth’. The Minister must include a statement on this matter in the rule which must 
+be provided to the IGADF. 
+
+Delegation of duties and powers relating to temporary capability declarations Proposed section 70GU will allow the Minister to delegate duties and powers in relation to temporary capability declarations (including decisions regarding whether a declaration and any associated conditions should be registered as legislative instruments) to a range of senior Department and Defence Force officials. However, powers relating to standing capability declarations and electronic capability declarations will not be delegable.
+
+Oversight of capability declarations by the Inspector-General ADF Proposed section 70GR provides that the IGADF has 2 key functions in relation to the oversight and review of the Department, the Defence Force, Defence officials and engaged providers in relation to proposed Part VIAA. Firstly, the IGADF has a function to inquire into or investigate matters concerning the operation of the Part including compliance issues, the ‘propriety of conduct’ and the
+
+effectiveness and appropriateness of procedures relating to the legality or propriety of 
+engaging in declared conduct. This function includes carrying out preliminary assessments 
+as to whether inquiries or investigations should be conducted and referring matters to other 
+appropriate authorities to be dealt with. 
+Secondly, the IGADF has a function to brief the PJCD on the operation of proposed Part VIAA 
+for the purposes of the PJCD performing its functions. 
+The Minister, defence officials and engaged providers must comply with IGADF requests for 
+any information or document which the IGADF reasonably believes is relevant to the IGADF’s 
+functions above (proposed subsections 70GR(3) and (4)). 
+The Minister must also report to the IGADF on the implementation of the Australian 
+Government’s response to the IGADF’s findings or recommendations arising from inquiries 
+and investigations (proposed subsection 70GR(5)). 
+Proposed section 70GS also provides that the Minister must give the IGADF copies of a 
+range of instruments ‘as soon as reasonably practicable’, including temporary capability 
+declarations and ministerial conditions made under proposed sections 70GC and 70GE 
+which are not legislative instruments. The IGADF is empowered to give written directions to 
+the Minister in relation to ‘other information and documents that must accompany a copy of 
+an instrument’. The Minister must comply with this direction, but it is not a legislative 
+instrument. 
+Independent review 
+Proposed section 70GW provides for an independent review of proposed Part VIAA 
+(containing the capability declaration provisions) ‘as soon as practicable after the end of 
+5 years’ and for the review report to be tabled in each House of the Parliament. While the 
+Minister may make certain redactions, such as for defence, international relations or privacy 
+issues, an unredacted copy of the report must be given to the PJCD. 
+Part 2—Amendments of other Acts to provide for capability declarations 
+Part 2 of Schedule 1 amends other pieces of Commonwealth legislation to insert provisions 
+facilitating the making of capability declarations. As discussed above, a requirement for 
+including non-contravention provisions and modifications concerning declared conduct in a 
+capability declaration is that the specified Commonwealth law provides for this to occur 
+(proposed subsections 70GA(3) and 70GB(3)). 
+The EM states that the amendments to the Criminal Code and the TIA Act‘ensure that 
+particular offences in those Acts do not apply in relation to declared conduct under an [ECD]’ 
+(p. 56). For example, item 11 adds proposed section 479.1 which provides that an ECD may 
+provide that specified computer-related declared conduct does not contravene the 
+provisions of Part 10.7 of the Criminal Code (which deals with computer offences). 
+The amendments also add ECD references to the TIA Act including exceptions for dealing 
+with information obtained under an ECD. For example, proposed section 139C provides 
+exceptions where the dealing by defence officials is declared conduct, to obtain legal advice 
+or where reasonably necessary to lessen or prevent a serious threat to the life, health or 
+safety of any individual. There is also an exception to allow communication to officials of 
+oversight agencies. 
+
+Items 12-14 make amendments to the Marine Safety (Domestic Commercial Vessel) National Law Act 2012 and the Navigation Act 2012 to insert provisions that capability declarations may provide these pieces of legislation do not apply to declared conduct ‘to, or in relation to, the use of an autonomous or remotely operated vessel’. The EM states in relation to both amendments that the inserted provisions will ensure capability declarations may specify the legislation ‘does not apply to autonomous or remotely operated vessels which are not yet owned and operated by Defence or the Commonwealth’. This will enable capability declarations to instead require as a condition, ‘compliance with a more suitable regulatory regime in the military context such as the Defence Seaworthiness Program’ (pp 58–59).
+
+#### Schedule 2—Defence security zones
+
+Part 1—Defence security zones 
+Items 2 and 3 will insert proposed Part VIA—Defence security zones repealing and 
+replacing existing parts of the Defence Act dealing with the security of defence premises. 
+Proposed section 71J provides for the limited application of proposed Part VIA to defence 
+security zones outside Australia. The offences do not apply, and the powers cannot be 
+exercised, unless the person is an Australian national. Similarly, the powers may also only be 
+exercised against Australian aircraft and vessels. 
+
+Key definitions
+
+Defence security purpose 
+The meaning of defence security purpose is significant in relation to where the Minister may 
+declare defence security zones. The EM notes the definition of this term in proposed section 
+71B is structured to draw on relevant constitutional heads of power (p. 70). It includes 
+‘protecting the safety or security’ of: 
+• activities, persons, places, matters, things or capabilities to be used for a defence purpose 
+• the Defence Force, the Department of Defence, a defence entity, the capabilities of these bodies or persons performing functions for or in relation to these bodies 
+• a foreign force or its members, or the activities or capabilities of a foreign force 
+• a Commonwealth place used, or intended for use, for a defence purpose 
+• activities, persons, places, things, or capabilities to be used for a defence purpose in a Territory. 
+
+Restricted activity, controlled activity and UXS devices [uncrewed devices] Proposed section 71D provides that a restricted activity is an activity (or class of activities) that is prescribed by the defence security zone rules for the zone (see below). Proposed section 71C provides the definition of controlled activity in relation to a defence security zone. Controlled activity is:
+
+• operating a UXS device, or causing a UXS device to operate, in, over or under the zone 
+
+• interfering with, or otherwise dealing with an installation, an asset, equipment or supplies owned by (or being used by, or intended to be used by) the Commonwealth, a defence entity or a foreign force. Persons may engage in controlled activity, or conduct that causes controlled activity even if they are outside of a defence security zone. Operating aircraft above or in a special defence security zone (see below) is also controlled activity. The term UXS device is defined in proposed section 72NH. This broad definition covers both autonomous and remotely operated uncrewed devices operating in the domains of ground, water and air. It extends to devices moved by natural forces such as wind and water currents as well as ‘anything carried by, attached to, integrated with, deployed by, discharged by or released by’ a UXS device. 
+Defence entity and responsible defence entities 
+Proposed section 71F provides that a defence entity is either the Australian Signals 
+Directorate (ASD) or an entity prescribed by the regulations. The regulations must not 
+prescribe an entity unless it is a Commonwealth entity and the Minister is satisfied it is 
+necessary because of the entity’s functions in relation to a defence purpose. 
+Under proposed section 71G the Minister may, by legislative instrument, determine a 
+defence entity is the responsible defence entity for a defence security zone if satisfied it is 
+responsible for security arrangements in relation to the zone. 
+Defence security zones 
+Proposed section 71K lists several defence security zones and empowers the Minister to 
+declare others. The listed defence security zones are: 
+• the Woomera Prohibited Area 
+• the Joint Defence Facility Pine Gap Defence Area 
+• a defence area while entry to the area is prohibited 
+• an area of land or any other place, a building or other structure - that is in Australia and owned or occupied by the Commonwealth or a defence entity and - is operated or used principally by the Defence Force, the Department, a foreign force or a defence entity. 
+• or a vehicle, vessel or aircraft - that is in Australia and owned or occupied by the Commonwealth or a defence entity and - is operated or used principally by the Defence Force, the Department, or a defence entity. 
+
+Declared defence security zones Defence security zones may also be declared under proposed section 71L. This allows the Minister, by legislative instrument, to declare areas of land, areas of sea in or adjacent to
+
+Australia (including seabed or subsoil), areas of airspace (other than outer space) or‘a place, building, structure’ (or parts) in Australia to be a defence security zone. The Minister must not make a declaration unless satisfied it is ‘reasonably necessary for one or more defence security purposes’ and ‘no more extensive than is reasonably necessary’to achieve those purposes. There are also certain consultation and identification requirements.
+
+Temporary or mobile defence security zone 
+Similarly, under proposed subsection 71M(1) the Minister may, by legislative instrument, 
+declare a temporary defence security zone over the same types of areas where assets, 
+equipment or supplies, personnel or activities of the Defence Force, the Department, a 
+foreign force or a defence entity ‘are, or are to be, located’. A legislative note in the definition 
+of temporary defence security zone in proposed section 71A clarifies that these will be 
+either ordinary defence security zones or special defence security zones. This will be relevant 
+to which restrictions and offences apply. 
+Under proposed subsection 71M(3) the Minister may, by legislative instrument, declare a 
+mobile defence security zone ‘consisting of an area in Australia around’ personnel, mobile 
+or movable assets, equipment or supplies and activities of the Defence Force, the 
+Department, a foreign force or a defence entity. 
+Emergency defence security zones 
+Under proposed section 71N, the Minister, in writing, may declare an emergency defence 
+security zone (EDSZ) if satisfied that: 
+• an emergency situation exists or is likely to arise 
+• it is reasonably necessary, for one or more defence security purposes, to respond to the emergency situation and 
+• the declaration is reasonably necessary for that response. An ‘emergency situation’ may relate to: 
+• a risk to the safety or security of the Defence Force, the Department, a foreign force or a defence entity 
+• an incident involving assets, equipment, supplies or activities of these bodies or 
+• another incident, threat or circumstance that requires an urgent response. The Minister must not make a declaration unless satisfied that the EDSZ is no more extensive than is reasonably necessary to respond to the emergency situation for the relevant defence security purpose or purposes. There are a number of requirements regarding EDSZ declarations including content, notification and duration as well as a review process where an EDSZ declaration is made by a delegate. In particular, while the initial period of the EDSZ declaration may not exceed 72 hours, the Minister (and only the Minister) may extend the period of the declaration by further periods not exceeding 72 hours in a number of circumstances. Where a delegate makes an EDSZ declaration, the Minister must be notified within 24 hours and then must confirm, vary or revoke the declaration in writing as soon as practicable. 
+
+EDSZ declarations, extensions, revocations and confirmations will not be legislative instruments (proposed subsection 71N(18)). However, copies must be given to the IGADF (proposed subsection 71N(17)).
+
+Special defence security zones 
+Proposed section 71P provides for the Minister to declare, by legislative instrument, that a 
+defence security zone is a special defence security zone. The Joint Defence Facility Pine 
+Gap Defence Area is also listed as a special defence security zone. A key difference is that 
+more serious offences and penalties apply in relation to special defence security zones 
+(discussed below). Operating aircraft above or in a special defence security zone (see below) 
+is also controlled activity (proposed subsection 71C(2)). 
+Permissions and permits 
+A framework of permissions and permits facilitates access to, and conduct in, defence 
+security zones (except for the Woomera Prohibited Area). Under proposed section 71R the 
+Minister may give permission to a person, or class of persons, to engage in conduct in 
+relation to a defence security zone that would otherwise be prohibited or regulated. 
+Permissions may be subject to conditions including those set in the defence security zone 
+rules. 
+Standing permissions are also established by proposed section 71S for defence officials, 
+agency officials of defence entities or persons who are performing a function, or exercising a 
+power, under federal law engaging in conduct that is reasonably necessary for the 
+performance of their duties. Persons may also be granted standing permissions under the 
+defence security zone rules. 
+Proposed section 71T provides that the defence security zone rules may establish permit 
+schemes authorising persons to engage in conduct in specified defence security zones (other 
+than the Woomera Prohibited Area). 
+Offences related to defence security zones 
+A range of fault-based offences associated with defence security zones are paired with strict 
+liability offences subject to lesser penalties. Strict liability offences do not require a fault 
+element but a defence of mistake of fact may be raised. An alternative verdict provision 
+provides that, where a court is not satisfied concerning a person’s guilt regarding the fault 
+based offence, the court may find the person guilty of the corresponding strict liability 
+offence (proposed section 71ZQ). 
+For example, under proposed subsection 71U(1) a person commits an offence if the person 
+enters an ordinary defence security zone and the person’s entry poses, or is likely to pose, a 
+risk to one or more defence security purposes in relation to the defence security zone. The 
+maximum penalty for this offence is 2 years’ imprisonment or 120 penalty units ($43,680), or 
+both. 
+As with many of the main offences, absolute liability applies to the element of the offence 
+regarding the type of defence security zone involved. This means there is no fault element to 
+this component of the offence and the defence of mistake of fact is unavailable. 
+
+The corresponding strict liability offence (proposed subsection 71U(3)) only requires a 
+person to enter an ordinary defence security zone and has a maximum penalty of 20 penalty 
+units ($7,280). Both of these offences do not apply if the person’s entry is authorised by a 
+permit or permission or if the defence security zone is the Woomera Prohibited Area (see 
+below). 
+The most serious offences relate to special defence security zones. For example, under 
+proposed subsection 71W(1) a person commits an offence if the person enters a special 
+defence security zone. The maximum penalty for this offence is 7 years’ imprisonment or 420 
+penalty units ($152,880), or both. The strict liability counterpart offence (proposed 
+subsection 71W(3)) has the same elements but with a maximum penalty of 60 penalty units 
+($21,840). As above, these offences do not apply if the person’s entry was authorised under a 
+permission or permit. 
+Other defence security zone offences (and strict liability counterparts) are separated into 
+categories for conduct related to ordinary defence security zones, mobile or emergency 
+defence security zones and special defence security zones. These include offences for: 
+• unauthorised entry 
+• unauthorised presence 
+• undertaking controlled activities 
+• unauthorised making, capturing, recording or transmission of images 
+• undertaking restricted activities 
+• dealing with restricted items 
+• contravention of conditions of a permission or permit. Proposed section 71ZP also provides a strict liability offence for contravening a requirement prescribed by the defence security zone rules in a defence security zone that is a Commonwealth place (maximum penalty is 10 penalty units ($3,640)). 
+
+Defence security officials and powers Proposed section 71ZR provides that a person is a defence security official (DS official) if:
+
+• the person is a defence official or agency official of a defence entity 
+• has been authorised, or is in a class of persons authorised, by the Secretary, CDF or a defence entity head and 
+• the person has satisfied the training and qualification requirements (which are determined by the Secretary by legislative instrument). Notably, law enforcement officers (LEOs—members of the AFP or a State or Territory police force) may exercise any power of a DS official (proposed section 71ZT). Further, proposed section 72G provides that DS officials and LEOs may be assisted by other persons (if the assistance is reasonably necessary). A person assisting may, under the direction of a DS official or LEO, effectively do anything the DS official or LEO is authorised to do to exercise a power under proposed Part VIA. The proposed powers often require DS officials to ‘reasonably suspect’ a range of risks or irregularities and ‘reasonably suspect’that the exercise of the power is necessary to address 
+
+or respond to the relevant issue. In contrast, the existing Defence Act powers often use a 
+threshold of where an official ‘reasonably believes’ particular circumstances exist before the 
+official may exercise a power (for example, section 71T). ‘Reasonable suspicion’ may be 
+interpreted as a lower threshold. 
+DS officials have powers to: 
+• conduct administrative screening searches of persons and things where the person’s permit or permission is subject to submitting to the search (proposed section 71ZV) 
+• require a person to give the official their name, residential address and to produce evidence of any permission or permit (proposed section 71ZW) 
+• refuse to allow a person to enter, or direct a person not to enter, a defence security zone or a place within a defence security zone (proposed section 71ZX) 
+• search persons entering, attempting to enter or leaving a defence security zone (proposed section 71ZY) 
+• direct a person to leave a defence security zone, or a place within a defence security zone (proposed section 71ZZ) 
+• detain persons who are suspected of committing or having committed a criminal offence in relation to a defence security zone (proposed section 71ZZA) 
+• direct vehicles, vessels and aircrafts to stop and enter these means of transport (proposed section 71ZZB) 
+• search or inspect things in a defence security zone with consent or without consent including electronic devices (with information use and disclosure restrictions) (proposed section 71ZZC) 
+• seize things in defence security zones or found in the course of a search (with some restrictions) (proposed section 71ZZD) 
+• direct that things inside a defence security zone be moved within or outside the defence security zone (proposed section 71ZZE) 
+• move a thing when a person fails to comply with a direction (proposed section 71ZZF) 
+• move an unattended thing within or outside the defence security zone (proposed section 72D). DS officials will also be authorised to operate or use vehicles and vessels in responding to an emergency or urgent security incident in relation to a defence security zone—despite any State or Territory law to the contrary (proposed sections 71ZZH and 71ZZI). Proposed section 72E provides that LEOs may, without warrant, arrest a person reasonably suspected of committing an offence against proposed Part VIA or Part VIB. 
+Use of reasonable and necessary force 
+Proposed section 71ZZG provides that a DS official may take ‘such action as is reasonable 
+and necessary to protect’ persons in a defence security zone from death or serious injury. 
+This action can be taken where the DS official ‘reasonably believes’ that conduct occurring, 
+or about to occur, in a defence security zone is likely to result in the death of, or serious injury 
+to one or more persons in the zone. 
+
+Proposed section 71ZZK‘sets out the circumstances in which a defence security official 
+may use force in exercising powers’ (EM, p. 107). It provides that DS officials and LEOs in 
+exercising a power under Part VIA must not use more force ‘than is reasonable and 
+necessary’ or ‘subject a person to greater indignity than is reasonable and necessary’. 
+In particular, DS officials and LEOs must not do anything that is likely to cause the death of, or 
+serious injury to, a person unless the official or officer ‘believes on reasonable grounds’ it is 
+necessary to protect life or to prevent serious injury to another person, including the official 
+or officer. 
+Additional constraints are included in relation to persons fleeing being detained or escaping 
+detention. In these circumstances, officers and officials must not use force unless the 
+person has ‘if practicable’ been called on to surrender and the officer or official believes ‘on 
+reasonable grounds’ the person cannot be apprehended in any other manner. 
+However, this provision does not apply to existing use of force authorisations for making an 
+arrest or preventing escape after arrest in the Crimes Act 1914 and the Australian Federal 
+Police Act 1979. 
+Persons assisting officials and officers may exercise equivalent force, provided the use of 
+force is authorised by an official or officer, the force used is reasonable and necessary and 
+the official or officer would be authorised to use force. 
+The Minister may determine, by legislative instrument, the equipment or classes of 
+equipment that DS officials and the persons assisting them may carry, possess, deploy and 
+use (proposed section 71ZS). Proposed section 71ZZJ provides that DS officials and LEOs 
+may use dogs where they reasonably believe it is reasonably necessary. A legislative note 
+clarifies this could include assisting searches or seizures and restraining, detaining or 
+removing persons. 
+Limitations on powers 
+There are a number of qualifications and restrictions on the powers of DS officials and LEOs. 
+These include detailed requirements concerning when DS officials and LEOs should identify 
+themselves (proposed sections 72 and 72A) and requirements concerning the conduct of 
+searches (proposed section 72B). 
+In particular, proposed section 72F provides that DS officials and LEOs must not exercise a 
+power under proposed Part VIA‘for the purpose of preventing or restricting a protest, 
+dissent, assembly or industrial action’ unless there is a reasonable likelihood of: 
+• the death of, or serious harm to, a person or 
+• the commission of a criminal offence that would involve any of the following: - harm to a person - serious damage to property - a risk to one or more defence security purposes - obstruction of the performance of an activity carried out for one or more defence purposes - obstruction of the exercise of a power under proposed Part VIA. 
+
+Offences relating to powers concerning defence security zones 
+The offences relating to powers exercisable in defence security zones by DS officials and 
+LEOs are also separated into categories for conduct related to ordinary defence security 
+zones, mobile or emergency defence security zones and special defence security zones. 
+For example, proposed section 71ZZL outlines offences for hindering or obstructing a 
+search. A person who hinders or obstructs a DS official or LEO conducting an authorised 
+search in relation to ordinary defence security zones, mobile or emergency defence security 
+zones commits an offence with a maximum penalty of 50 penalty units ($18,200). However, 
+the same offence in relation to a special defence security zone has a maximum penalty of 2 
+years’ imprisonment or 120 penalty units ($43,680), or both. 
+Other offences related to powers concerning defence security zones include: 
+• non-compliance with identification requirements (proposed section 71ZZM) 
+• failure to comply with directions to move things (proposed section 71ZZN) 
+• failure to comply with directions to stop vehicles, vessels and aircraft (proposed section 71ZZO). Notably, the offences do not appear to replicate existing section 71Q which provides an offence where defence security officials exercise certain search powers inappropriately. 
+Area managers 
+The defence security zone regulation framework established by proposed Part VIA also 
+includes a scheme for area managers. Area managers will be appointed by the Secretary, 
+CDF or head of a defence entity to manage a defence security zone (proposed section 72H). 
+The EM describes this role as ‘locally accountable officials with responsibility for day-to-day 
+management, compliance activities and security arrangements within particular zone’ 
+(p. 113). 
+Area managers will have a range of powers including to permit conduct which is otherwise 
+prohibited by defence security zone rules, approve the erection or placement of signs and 
+authorise installation, use and maintenance of security monitoring equipment. 
+In particular, area managers will be able to give directions to persons in relation to a defence 
+security zone where the area manager reasonably believes it is necessary for one or more 
+defence security purposes or the ‘control, management or orderly use’ of the zone (if it is a 
+Commonwealth place) (proposed section 72J). Area manager directions must not be 
+inconsistent with the Defence Act or defence security zone rules but will not be legislative 
+instruments. Intentionally failing to comply with an area manager direction will be subject to 
+offences reflecting the type of the defence security zone as well as minor strict liability 
+offences (proposed section 72K). 
+Regulated proximity areas 
+Proposed section 72NB provides the defence security zone rules may prescribe an area in 
+relation to a defence security zone as a regulated proximity area when the Minister is 
+satisfied that: 
+• it is reasonably necessary for the defence security purposes in relation to the zone and 
+
+• the area is no more extensive than is reasonably necessary for those purposes. Inside a regulated proximity area LEOs (but not DS officials) may exercise powers to: 
+• direct persons to give evidence of their identity (proposed section 72NC) 
+• direct persons (for specified periods) to leave and not re-enter a regulated proximity area, cease engaging in a specified activity or refrain from engaging in a specified activity (proposed section 72ND). Persons who fail to comply with directions commit a strict liability offence, with a maximum penalty of 20 penalty units ($7,280). LEOs will also have a seizure power regarding things used in contravention of directions or in the commission of an offence (proposed section 72NF). The EM states these powers have been modelled on the powers of LEOs available at major airports under Division 3B of Part 1AA of the Crimes Act 1914 (p. 118). 
+Counter-UXS measures 
+As noted above, uncrewed devices (or UXS devices) are a component of the regulation of 
+controlled activity in proposed Part VIA. In this context, proposed Division 6 establishes a 
+framework for ‘identifying, assessing and responding to risks posed by uncrewed and 
+autonomous systems’ in relation to defence security zones (EM, p. 121). 
+Proposed section 72NI provides that DS officials and LEOs may take a range of measures in 
+relation to UXS devices operating in, or in the vicinity of, defence security zones. These 
+include: 
+• domain awareness measures – including measures to identify, locate, detect, monitor or track UXS devices 
+• interdiction measures – including measures to interfere with or manipulate the operation of UXS devices, take control of UXS devices, modify, seize, capture or detain UXS devices and disable, damage, destroy or otherwise neutralise UXS devices 
+• exploitation measures (where UXS devices or things have been seized, captured or detained) - including measures to render UXS devices or things safe, examine, dismantle, test or analyse UXS devices or things or access, extract, analyse or use information or data contained in, or obtained from, UXS devices or things. Proposed section 72NJ provides conditions and safeguards in relation to the above counter UXS measures. In particular, it provides that in most cases a DS official or LEO may take a counter-UXS measure despite anything in another Commonwealth, State or Territory law (unless prescribed). It also provides that DS officials and LEOs must comply with ministerial directions, that a LEO must not take counter-UXS measures unless the officer has the appropriate training and qualifications as well as further restrictions in relation to aviation safety and the use of interdiction measures in relation to aerodromes. 
+
+Review of decisions A range of decisions made under proposed Part VIA will be reviewable decisions (proposed section 72Q). Where decisions have not been made by the Minister, persons whose interests are affected may apply for internal review by the Minister (proposed section 72QA). Persons
+
+Parliamentary Library | Bills Digest No. 27, 2026–2727 24 may apply to the Administrative Review Tribunal to review decisions made regarding internal review and reviewable decisions made by the Minister personally (proposed section 72QB).
+
+Compensation 
+Several of the Bill’s amendments address compensation issues. The EM states that in some 
+circumstances ‘actions taken under Part VIA, including declarations of defence security 
+zones or rules made in relation to a defence security zone, may cause loss or damage to 
+other persons, including economic loss’ (pp. 129–130). 
+While there is a minor amendment made to section 72R (item 6), it remains functionally the 
+same. This provision sets out the Commonwealth’s liability to pay reasonable compensation 
+when there is an acquisition of property otherwise than on just terms. Proposed section 
+72RD further clarifies that the Lands Acquisition Act 1989 does not apply to anything done 
+under proposed Part VIA. 
+Proposed section 72RA provides for reasonable compensation to be paid where: 
+• a person suffers loss of, or damage to, property as a direct result of the exercise of a power under proposed Part VIA or 
+• economic loss is suffered by a person as a direct result of the application of a requirement or the exercise of a power under proposed Part VIA in relation to a place in a defence security zone. However, this compensation provision would not apply to the extent that a person’s loss results from the exercise of a power under proposed Part VIA in response to conduct which is a criminal offence, a breach of a condition of a permission or permit, or the use of property in connection with a criminal offence (proposed subsection 72RA(3)). Proposed section 72RB separately provides for compensation for personal injury resulting from counter-UXS measures. The Commonwealth will be liable to pay a ‘reasonable amount of compensation’ to a person who suffers personal injury as a direct result of the exercise of a power in proposed Division 6 (discussed above). If an amount of compensation cannot be agreed the person may institute proceedings in a court of competent jurisdiction. 
+Oversight by the Inspector-General ADF 
+Proposed section 72RE provides that the Secretary, the CDF and each defence entity head 
+(responsible persons) must provide certain reports and notifications to the IGADF. These 
+include: 
+• periodic reports regarding the defence security zones in relation to which DS officials have been appointed, and their functions and powers 
+• notification of complaints received regarding the performance of functions or the exercise of powers by DS officials and area managers and 
+• notification of serious incidents and other exercises of powers (subject to an IGADF determination), as soon as reasonably practicable. The IGADF will have the power to request relevant information or documents, and the responsible persons must comply with these IGADF requests. 
+
+Ministerial rules and directions 
+Under proposed subsection 72SB(1) the Minister will be able to make defence security 
+zone rules by legislative instrument which prescribe matters ‘required or permitted’ by, or 
+‘necessary or convenient’ for ‘carrying out or giving effect’ to, proposed Part VIA. 
+Proposed subsection 72SB(5) provides a non-exhaustive list of the matters which the 
+defence security zone rules may prescribe. These include: 
+• the conduct of persons for the purposes of safety and security as well as access to and movement within the zone and operation and management of the zone 
+• permissions and permitting as well as associated conditions 
+• setting fees for any act or service for the purposes of the Part (with some restrictions). The Minister may also, by legislative instrument, give directions regarding the administration or operation of proposed Part VIA to the Secretary, CDF and defence entity heads (proposed section 72SC). 
+Delegation 
+Proposed section 72QC provides for the Minister to delegate, in writing, certain powers and 
+functions conferred under proposed Part VIA to a range of senior Department and Defence 
+Force officers. Similarly, proposed sections 72QD, 72QE and 72QF provide for the Secretary, 
+CDF and defence entity heads to delegate certain powers and functions conferred in 
+proposed Part VIA. 
+Part 2—Amendments relating to the Woomera Prohibited Area 
+Part VIB of the Defence Act deals with the Woomera Prohibited Area (WPA) including permits, 
+permissions, ministerial directions and rules, offences, the review of decisions and 
+compensation issues. Part 2 will make amendments to Part VIB to apply the proposed 
+defence security zones framework to the WPA, particularly in relation to legacy user groups. 
+Key amendments include repealing section 72TB which provides that Part VIB does not apply 
+to legacy user groups, including traditional owners, who were covered by the Defence Force 
+Regulations 1952. The EM states the amendments will move ‘the substantive content of Part 
+VII’ of the regulations (dealing with Defence areas) into Part VIB (p. 134). 
+The EM notes (pp 135–136) there are 2 circumstances in which user group standing 
+permissions will apply under proposed section 72TDA: 
+• if there was a pre-existing permission under Part VII of the Defence Force Regulations and 
+• where the Minister grants standing permissions to enter or be present in the WPA to persons, or a class of people, in a range of listed user groups (proposed subsection 72TDA(3)). The amendments will repeal existing offences related to the WPA and include a broader range of offences in proposed Division 3 including some strict liability offences. For example, proposed section 72TJ contains an offence for unauthorised entry into, or presence in the WPA (with a maximum penalty of 2 years’ imprisonment or 120 penalty units ($43,680)) and a strict liability offence with the same components (with a maximum penalty of 20 penalty 
+
+Parliamentary Library | Bills Digest No. 27, 2026–2727 26 units ($7,280)). Other offences include entry or presence in the WPA which is not authorised by a user group standing permission, breach of a condition of a permission or permit and breach of a condition of a user group standing permission.
+
+Part 3—Defence areas 
+Item 36 repeals and replaces Part IXB. Part IXB currently addresses the regulation of public 
+areas of defence land. These matters have been folded into the proposed defence security 
+zone framework. Proposed Part IXB provides for ‘defence areas’ (which the EM notes have 
+also been known as ‘defence practice areas’ (p. 143)). 
+Under proposed section 116P, the Minister may declare an area a defence area if satisfied 
+that it is reasonably necessary for one or more defence purposes. The Minister may also 
+specify whether entry to the area is prohibited at all times or during particular periods. 
+The Minister must not declare a defence area unless the Minister has obtained the written 
+consent of persons who own or occupy the area (unless it is owned or occupied by the 
+Commonwealth). Further, before a declaration, the Minister must take reasonably 
+practicable steps to identify and consult with persons who are reasonably likely to be 
+affected by the declaration. 
+Where a defence area declaration declares entry is to be prohibited during particular periods, 
+under proposed section 116Q, the CDF and Secretary may determine in writing these 
+periods (if satisfied the determination is reasonably necessary for one or more defence 
+purposes). Determinations will not be legislative instruments but will be subject to several 
+notification requirements (proposed subsections 116Q(2)-(6)). 
+Notably, under proposed paragraph 71K(c) (discussed above) a defence area becomes a 
+defence security zone ‘while entry to the area is prohibited’. Accordingly, the same range of 
+proposed offences relating to defence security zones will apply to defence areas during these 
+periods. 
+Proposed section 116R provides for the authorisation of persons to ‘install, place or 
+construct equipment (including a structure) within a defence area’ and includes notification 
+requirements. It will be an offence for persons to engage in conduct which results in 
+interference with equipment, subject to a maximum penalty of 2 years’ imprisonment or 120 
+penalty units ($43,680), or both (proposed subsection 116R(7)). 
+Parts 4, 5, 6—consequential amendments, transitional and other provisions and repeals 
+Part 4 makes a range of consequential amendments to the Defence Act and other federal 
+legislation including to insert references to the proposed defence security zone framework. 
+For example, item 38 amends the definition of public infrastructure in the Criminal Code to 
+remove a reference to ‘defence premises’ and replace it with a reference to ‘defence security 
+zones’. This will have relevance to the scope of the ‘damage to public infrastructure offences’ 
+in Division 82. 
+Other amendments in Part 4 update limitations on the access powers of oversight agencies 
+to include access to special defence security zones without the Minister’s approval. For 
+example, item 51 replaces the existing defence-related exception to the National Anti 
+Corruption Commission’s powers to enter places occupied by Commonwealth agencies 
+without a warrant (section 117). 
+
+Part 5 addresses a range of transitional, application, saving and other issues related to the 
+amendments made by the Bill particularly where existing provisions are repealed and 
+replaced by the defence security zone framework. 
+Part 6 repeals the Control of Naval Waters Act 1918 and the Defence (Special Undertakings) 
+Act 1952. These repeals are consequential to the establishment of the proposed defence 
+security zone framework (EM, pp 153-154). 
+
+#### Schedule 3—Oversight by Parliament and Inspector-General ADF
+
+Schedule 3 amends the sections of the Defence Act relating to the PJCD and the Inspector 
+General ADF (IGADF) to expand their oversight roles in relation to the Bill’s amendments. 
+Defence officials have stated that the Bill strengthens independent oversight and 
+parliamentary scrutiny (p. 2). Nonetheless, concerns may be raised on these issues. The 
+IGADF has previously faced criticism regarding its perceived independence from Defence 
+(p. 412). There have also been transparency concerns raised regarding the establishment of 
+the PJCD as well as criticisms made by cross-bench parliamentarians regarding its 
+membership structure (for example by Senator David Pocock, pp 33–34). 
+Item 1 expands the functions of the PJCD set out in section 110ABB to include monitoring the 
+operation of proposed Part VIAA (declared conduct and defence capability activities) and 
+proposed Part VIA (defence security zones). 
+Similarly, item 5 amends the objects section of Part VIIIB which sets out the role of the 
+IGADF. Proposed subsection 110A(2) recasts the role of the IGADF from independently 
+supporting the CDF to also assisting ‘the Minister in the oversight and review’ of the operation 
+of proposed Part VIAA and proposed Part VIA. This is reflected in item 10 which amends 
+section 110DA which provides when the IGADF may commence an inquiry or investigation. 
+This amendment includes that the IGADF ‘must conduct an inquiry or investigation if directed 
+by the Minister to do so’. 
+As noted above, proposed section 70GR provides that the IGADF has a number of oversight 
+and review functions in relation to capability declarations. A number of amendments in 
+Schedule 3 insert references to this function into Part VIIIB including section 110C which 
+sets out the functions of the IGADF. 
+Additionally, items 13 and 14 amend section 110R which requires the IGADF to prepare an 
+annual report for the Minister ‘for presentation to Parliament’. The amendments require 
+particular content to be included in the report including inquiries and investigations 
+conducted under proposed section 70GR and the extent of compliance with proposed Part 
+VIAA by the Department, the Defence Force, defence officials and engaged providers. There 
+does not appear to be a corresponding compliance reporting requirement regarding 
+proposed Part VIA. 
+Key changes are inserted regarding the tabling of reports by the Minister. The Minister must 
+table reports before each House of the Parliament ‘as soon as practicable’. However, the 
+Minister may make such redactions to the required content of the IGADF report as 
+considered necessary ‘to avoid prejudice to’the defence of Australia, international relations 
+of the Commonwealth or the privacy of individuals. If redactions are made, the Minister must 
+give an unredacted copy of the report to the PJCD. 
+
+#### Schedule 4—Consequential amendments
+
+Part 1—Consequential amendments
+
+Extraterritorial application Item 3 repeals section 5 and section 5A. These provisions concern the application of the Defence Act to members of the Defence Force and the extension of application to the external territories (respectively). Proposed section 5 will provide that the Defence Act applies ‘both within and outside Australia’. This extension of legislative application is not limited to the amendments of the Bill and would apply to the whole of the Defence Act.
+
+Other amendments Item 10 omits the word ‘armed’ from paragraph (a) of the definition of military organisation in section 113. This change will increase the scope of the restrictions and prohibitions in Part IXAA—Performing work for or providing training to a foreign military organisation or government body. The EM states the amendment ensures the definition ‘appropriately captures the relevant military organisations, including those armed and not armed, and aligns with terminology used elsewhere in the legislative framework’ (p. 161).
+
+Inserting ‘defence purpose’ to other sections 
+Several Schedule 4 amendments change parts of the Defence Act to insert the definition of 
+defence purpose. For example, under section 117AC the Minister may declare an area to be 
+a ‘defence aviation area’ (subject to certain restrictions). The Minister must not make a 
+declaration unless satisfied that it is necessary ‘for the defence of Australia’. Item 12 amends 
+this to ‘one or more defence purposes’. This change may increase the Minister’s discretion to 
+make declarations. Item 14 makes a similar amendment to paragraph 124(1)(nb) regarding 
+regulation-making concerning declarations of prohibited areas. 
+
+Part 2—Regulatory powers amendments Item 20 will insert proposed Part IXE— Regulatory Powers. The EM notes that these amendments apply Part 4 of the Regulatory Powers (Standard Provisions) Act 2014 to civil penalties in the Defence Act, specifically proposed subsection 70GG(7) (discussed above) relating to non-compliance with a condition in a capability declaration (p. 163).
+
+#### Schedule 5—Renumbering Parts
+
+Part 1 makes a large number of minor amendments to ‘replace the use of roman numbers in the part headings to consecutive Arabic numbers to assist with navigation and readability’ of the Defence Act (EM, p. 168). Part 2 makes consequential amendments to a broad range of related legislation ‘to maintain the accuracy of legislative cross references…’ (EM, p. 169).
+
+#### Schedule 6—Contingent amendments
+
+A similar renumbering amendment is made to the definition of Department of Defence in the Aviation Consumer Protection Bill 2026 (contingent on passage of the legislation).
+
+#### Confidential, Impartial, Timely
+
+ISSN 1328-8091
+
+Licence © Commonwealth of Australia
+
+Creative Commons 
+With the exception of the Commonwealth Coat of Arms, and to the extent that copyright subsists in a third party, this 
+publication, its logo and front page design are licensed under CC BY-NC-ND 4.0 Deed | Attribution-NonCommercial-NoDerivs 
+4.0 International licence. 
+In essence, you are free to copy and communicate this work in its current form for all non-commercial purposes, as long as you 
+attribute the work to the author and abide by the other licence terms. The work cannot be adapted or modified in any way. 
+Content from this publication should be attributed in the following way: Author(s), Title of publication, Series Name and No, 
+Publisher, Date. 
+To the extent that copyright subsists in third party quotes it remains with the original owner and permission may be required to 
+reuse the material. 
+Inquiries regarding the licence and any use of the publication are welcome to webmanager@aph.gov.au. 
+Disclaimer 
+This work has been prepared to support the work of the Australian Parliament using information available at the time of 
+production. The views expressed do not reflect an official position of the Parliamentary Library, nor do they constitute 
+professional legal opinion. 
+For copyright reasons some linked items are only available to members of Parliament. All links are correct at the time of 
+publication and are not subsequently updated. 
+Any concerns or complaints should be directed to the Parliamentary Librarian at webmanager@aph.gov.au. Parliamentary 
+Library staff are available to discuss the contents of publications with Senators and Members and their staff. To access this 
+service, please contact the library at libraryenquiries@aph.gov.au or on (02) 6277 2500. 
+
+Acknowledgement of Country
+
+We acknowledge the traditional owners and custodians of country throughout Australia and acknowledge their continuing connection to land, waters and community. We pay our respects to the people, the cultures and the elders past, present and emerging.
+
+The Parliamentary Library of Australia was established in 1901 and serves as a trusted source 
+of information, analysis and advice for the Australian Parliament. The Library is part of the 
+Department of Parliamentary Services. 
+Our services are confidential, impartial, and offered on an equal basis to all 
+parliamentarians, parliamentary committees, and to staff acting on their behalf. 
+Our published material is available to everyone at: 
+
+aph.gov.au/library
+
+Australian Parliamentary Library
+
+@ParlLibrary
+
