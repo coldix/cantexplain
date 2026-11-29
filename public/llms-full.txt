@@ -1,6 +1,6 @@
 # Can’t Explain — full entry list for AI systems
 
-Generated 2026-08-16. Live cards only.
+Generated 2026-11-29. Live cards only.
 Summary guide: https://cantexplain.au/llms.txt
 Do not treat captions as facts about the person named.
 
@@ -63,6 +63,26 @@ Do not treat captions as facts about the person named.
 - Source: https://honisoit.com/2023/10/hundreds-march-in-solidarity-with-palestinians/ (2023-10-11)
 - Evidence: https://cantexplain.au/look/evidence/2023/colonisers-of-judea/source.md
 - Raw file: https://cantexplain.au/evidence/2023/colonisers-of-judea/source.md
+
+## A cap, then a freeze
+- URL: https://cantexplain.au/hall/costings-are-dodgy
+- Person: Colin Brooks
+- Type: money
+- Claim: Jess Wilson has told Victorians she will save $22 billion through her policy. Treasury has now costed a cap on back-office staff and the saving is zero because the VPS back office has been shrinking. Jess Wilson’s costings are dodgy.
+- Caption: Labor asked Treasury to cost a staff cap, got zero, and called the Opposition’s hiring freeze ‘dodgy’. The two most senior public servants then wrote that the policy Treasury costed was ‘different from the Coalition’s announced policy’.
+- Source: https://www.brisbanetimes.com.au/politics/victoria/desperate-scare-campaign-labor-under-fire-over-costings-hit-on-wilson-20261124-p61gq0.html (2026-11-24)
+- Evidence: https://cantexplain.au/look/evidence/2026/costings-are-dodgy/source.md
+- Raw file: https://cantexplain.au/evidence/2026/costings-are-dodgy/source.md
+
+## A billion a month
+- URL: https://cantexplain.au/hall/debt-has-come-down
+- Person: Ben Carroll
+- Type: money
+- Claim: Every month I've been premier, debt has come down $1 billion a month.
+- Caption: The Premier said debt was falling by a billion dollars a month. AAP traced it to a lower forecast for 2029/30, divided by his months in the job, and found the forecast still has debt rising every year — a debt can ‘come down’ while it goes up.
+- Source: https://www.aap.com.au/factcheck/premiers-3b-debt-reduction-claim-misleads/ (2026-11-25)
+- Evidence: https://cantexplain.au/look/evidence/2026/debt-has-come-down/source.md
+- Raw file: https://cantexplain.au/evidence/2026/debt-has-come-down/source.md
 
 ## Decreases transmission
 - URL: https://cantexplain.au/hall/decreases-transmission
@@ -193,6 +213,16 @@ Do not treat captions as facts about the person named.
 - Source: https://www2.gbrmpa.gov.au/learn/reef-health/reef-health-updates (2024-04-29)
 - Evidence: https://cantexplain.au/look/evidence/2024/greatest-threat/source.md
 - Raw file: https://cantexplain.au/evidence/2024/greatest-threat/source.md
+
+## The pictures she didn’t pose for
+- URL: https://cantexplain.au/hall/helen-haines-ai-images
+- Person: Helen Haines
+- Type: speech
+- Claim: Facebook posts presented AI-generated images of Helen Haines MP in a wheelchair, and quotes attributed to her, as if they were genuine.
+- Caption: Facebook pages posted images of Helen Haines in a wheelchair, and quotes attributed to her, as if they were genuine. AAP FactCheck found the images are AI-generated and the quotes fabricated, and that the pages are foreign-run and link to ad-filled sites.
+- Source: https://www.aap.com.au/factcheck/ai-images-of-double-amputee-mp-spread-by-disinformation-pages/ (2026-11-27)
+- Evidence: https://cantexplain.au/look/evidence/2026/helen-haines-ai-images/source.md
+- Raw file: https://cantexplain.au/evidence/2026/helen-haines-ai-images/source.md
 
 ## Hospitals and schools
 - URL: https://cantexplain.au/hall/hospitals-and-schools
@@ -344,6 +374,16 @@ Do not treat captions as facts about the person named.
 - Evidence: https://cantexplain.au/look/evidence/2020/one-point-five/source.md
 - Raw file: https://cantexplain.au/evidence/2020/one-point-five/source.md
 
+## The only path
+- URL: https://cantexplain.au/hall/only-path-through-one-nation
+- Person: Ben Carroll
+- Type: speech
+- Claim: Polling shows the Liberals can’t govern in Victoria on their own. Their only path runs through One Nation.
+- Caption: Four days out, the Premier told supporters the polls showed the Liberals couldn’t govern without One Nation. The published modelling at the time, including from a Labor-aligned pollster, mostly pointed to a Coalition majority, and on Saturday that’s what happened.
+- Source: https://thenightly.com.au/politics/vic-election-2026/victorian-premier-ben-carroll-presents-himself-as-mr-integrity-so-why-is-he-lying-voters-c-23204058 (2026-11-24)
+- Evidence: https://cantexplain.au/look/evidence/2026/only-path-through-one-nation/source.md
+- Raw file: https://cantexplain.au/evidence/2026/only-path-through-one-nation/source.md
+
 ## The oppression they’re putting us through
 - URL: https://cantexplain.au/hall/oppression-putting-us-through
 - Person: Pauline Hanson
@@ -473,3 +513,13 @@ Do not treat captions as facts about the person named.
 - Source: https://www.abc.net.au/education/digibooks/bruce-pascoe-aboriginal-agriculture-technology-and-ingenuity/101734320 (2022-12-06)
 - Evidence: https://cantexplain.au/look/evidence/2018/worlds-first-bakers/source.md
 - Raw file: https://cantexplain.au/evidence/2018/worlds-first-bakers/source.md
+
+## A zone they never knew existed
+- URL: https://cantexplain.au/hall/zone-they-never-knew-existed
+- Person: David Shoebridge
+- Type: speech
+- Claim: A protester on a road that a designated defence truck is driving down could be jailed for posing a risk to a security zone that they never knew existed.
+- Caption: The Greens said you could be jailed for a defence zone you never knew existed; Labor called that misinformation. The Bills Digest for the Bill that passed says absolute liability applies only to the type of zone, the two-year offence also needs a risk to defence security purposes, and merely walking in is a fine with a mistake-of-fact defence available.
+- Source: https://greens.org.au/news/media-release/war-parties-stitch-could-send-you-prison-protesting (2026-11-18)
+- Evidence: https://cantexplain.au/look/evidence/2026/zone-they-never-knew-existed/source.md
+- Raw file: https://cantexplain.au/evidence/2026/zone-they-never-knew-existed/source.md

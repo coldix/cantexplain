@@ -1,0 +1,28 @@
+Parliamentary Library, Bills Digest No. 27, 2026–27, 13 November 2026
+Defence Legislation Amendment (Accelerating Capability and Protecting Bases) Bill 2026
+
+Official PDF:
+https://parlinfo.aph.gov.au/parlInfo/download/legislation/billsdgs/11126127/upload_binary/11126127.pdf
+Bill homepage (200 on 30 November 2026):
+https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7568
+
+A full text conversion of the Digest is in bills-digest-27-2026-27.txt.
+
+Verified excerpt, “Offences related to defence security zones”:
+
+A range of fault-based offences associated with defence security zones are paired with strict liability offences subject to lesser penalties. Strict liability offences do not require a fault element but a defence of mistake of fact may be raised. An alternative verdict provision provides that, where a court is not satisfied concerning a person’s guilt regarding the fault based offence, the court may find the person guilty of the corresponding strict liability offence (proposed section 71ZQ).
+
+For example, under proposed subsection 71U(1) a person commits an offence if the person enters an ordinary defence security zone and the person’s entry poses, or is likely to pose, a risk to one or more defence security purposes in relation to the defence security zone. The maximum penalty for this offence is 2 years’ imprisonment or 120 penalty units ($43,680), or both.
+
+As with many of the main offences, absolute liability applies to the element of the offence regarding the type of defence security zone involved. This means there is no fault element to this component of the offence and the defence of mistake of fact is unavailable.
+
+The corresponding strict liability offence (proposed subsection 71U(3)) only requires a person to enter an ordinary defence security zone and has a maximum penalty of 20 penalty units ($7,280). Both of these offences do not apply if the person’s entry is authorised by a permit or permission or if the defence security zone is the Woomera Prohibited Area (see below).
+
+The most serious offences relate to special defence security zones. For example, under proposed subsection 71W(1) a person commits an offence if the person enters a special defence security zone. The maximum penalty for this offence is 7 years’ imprisonment or 420 penalty units ($152,880), or both. The strict liability counterpart offence (proposed subsection 71W(3)) has the same elements but with a maximum penalty of 60 penalty units ($21,840). As above, these offences do not apply if the person’s entry was authorised under a permission or permit.
+
+Senate amendments, 19 November 2026 (schedule of amendments made by the Senate; 9 Government amendments agreed to), did not change sections 71U or 71W or the fault elements of the zone-entry offences. They added Parliamentary Joint Committee on Defence oversight of certain unregistered instruments, and an independent review of the defence security zone Part after five years.
+
+Schedule of amendments:
+https://parlinfo.aph.gov.au/parlInfo/download/legislation/sched/r7568_sched_206425fc-6e04-4c41-bf11-9e75f49ddd73/upload_pdf/Defence%20Legislation%20Amendment%20(Accelerating%20Capability%20and%20Protecting%20Bases)%20Bill%202026.pdf
+
+The Bill passed both Houses on 23 November 2026 (r7568, as passed).
