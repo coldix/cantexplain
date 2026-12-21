@@ -1,0 +1,1034 @@
+Royal Commission on Antisemitism and Social Cohesion, Final Report, Volume 2
+Source: https://asc.royalcommission.gov.au/system/files/2026-12/final-report-volume-2.pdf (downloaded 21 Dec 2026)
+Extract 1: Volume 2 contents, Chapter 6 entries. Extract 2: printed pages 8 and 24 (start of section 6.1 and its last page, before 6.2 begins on printed page 25).
+Text produced with pdftotext -layout; spacing follows the PDF layout.
+
+===== Extract 1: Volume 2 contents =====
+
+    5.3 Antisemitic attitudes ........................................................................................206
+    5.4 Communal perceptions of antisemitism ..........................................................211
+
+
+Volume 2
+Chapter 6. Drivers of antisemitism and violent extremism ....................................7
+    6.1 Islamist extremism and jihadism .........................................................................8
+    6.2 Extremist far-right ideology ...............................................................................25
+    6.3 Extremist far-left ideology .................................................................................29
+    6.4 Other extremist ideologies ................................................................................33
+    6.5 Antisemitism across extremist ideologies .........................................................37
+    6.6 The limits of ideology-driven frameworks .........................................................38
+    6.7 Social, economic and personal pressures ........................................................39
+    6.8 The online environment ....................................................................................47
+    6.9 Foreign interference .........................................................................................51
+
+Chapter 7. Online environment ...............................................................................57
+    7.1 The online environment ....................................................................................60
+    7.2 Antisemitism and hate in the online environment .............................................62
+    7.3 Drivers of antisemitism in the online environment ............................................70
+    7.4 Responses of platforms and providers ............................................................. 72
+    7.5 Existing legal frameworks .................................................................................86
+    7.6 Regulatory and law enforcement arrangements ...............................................93
+    7.7 Comparative approaches to digital regulation ..................................................99
+    7.8 Recent reform and future steps ......................................................................102
+
+Chapter 8. Protests and policing ..........................................................................115
+    8.1 Legal background ...........................................................................................116
+    8.2 Case study: 9 October 2023 ...........................................................................124
+    8.3 Case study: White Australia assembly ...........................................................143
+    8.4 Issues and recommendations .........................................................................147
+
+Chapter 9. Security arrangements for the Jewish community ..........................157
+    9.1 Security threat to Jewish community ..............................................................159
+    9.2 Security arrangements for the Jewish community ..........................................166
+
+
+
+2            Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+
+===== Extract 2: printed pages 8 to 24 (section 6.1) =====
+
+----- PDF page 10 -----
+5.    Islamist extremism/jihadism, political far-right extremism and far-left extremism
+      all exhibit elements of antisemitism. A feature of the contemporary landscape
+      is the emergence of extremist actors who lack any clear ideology. Many in this
+      cohort are teenagers, or younger children, who are likely to have been
+      influenced by online content and chatroom discussions. The welter of
+      antisemitic content online increases the risk that young people lacking any
+      ideology, who are simply drawn to violence for its own sake, will identify Jews
+      as their target.
+
+
+6.1 Islamist extremism and jihadism
+
+6.1.1 The nature of Islamist extremism
+6.    The following analysis draws largely on the report and oral evidence of
+      Dr Rodger Shanahan. Dr Shanahan holds a PhD in Arabic and Islamic Studies
+      from the University of Sydney. He was previously a Research Fellow at the
+      Lowy Institute for International Policy and an Associate Professor at the
+      National Security College, where he taught a course on ‘Sectarianism and
+      Religiously Motivated Violence’. He has had extensive military and diplomatic
+      experience while based in the Middle East. He has given expert evidence in
+      Australian courts and has been qualified as an expert on terrorist ideologies in
+      the trials of many individuals charged with terrorist offences in Australia.
+
+7.    Although the Terms of Reference refer to ‘religious’ extremism, the threat to
+      the Australian Jewish community is from Islamist extremism. This is a form of
+      extremism that adopts literalist interpretations of the sources of Islamic law,
+      such as the Quran and the Sunnah, and pays no regard to the contemporary
+      social and political environment in which the Muslim community lives.5 There
+      are extremist ideologies linked to both Sunni and Shia Islam.
+
+6.1.1.1 Shia Islamist extremism
+8.    Shia represent a much smaller but nonetheless significant population of
+      Australian Muslims. They are themselves frequently a target of Sunni extremist
+      rhetoric and violence.
+
+9.    Contemporary Shiism was politically quiescent until the 1979 Iranian
+      Revolution introduced an extreme form of activism among some Shia
+      communities. The Iranian regime sought to exploit historical grievances and to
+      export a revolutionary form of Shiism, particularly to countries such as
+
+
+
+
+5
+ Exhibit 8-004, Expert Report of Dr Rodger Shanahan (Shanahan Report), 30 July 2026,
+EWR.5999.0001.0244_R, [9].
+
+
+8        Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 11 -----
+      Lebanon, Bahrain and Iraq, where the Shia population had long-standing
+      political and social grievances.6
+
+10.   Groups such as the Lebanese Hezbollah were formed at this time, with the
+      support of the Islamic Revolutionary Guard Corps. Since then, Shia extremism
+      has normally relied to a greater or lesser degree on support from Iran. Shia
+      extremist groups and/or individuals are often used to advance Iranian political
+      and strategic interests.7
+
+11.   Shia Islamist extremism is antisemitic, and there is a significant recent history
+      of Shia Islamist extremists targeting Jewish individuals and institutions, both in
+      Australia and overseas.8 The Australian Security Intelligence Organisation
+      (ASIO) assessed that the Iranian Government and the Islamic Revolutionary
+      Guard Corps instigated at least two attacks against Jewish targets, the arsons
+      of Lewis’ Continental Kitchen in Sydney and the Adass Israel Synagogue in
+      Melbourne.9
+
+6.1.1.2 Sunni Islamist extremism
+12.   The extremist tendency within Sunni Islam is most commonly connected to the
+      ‘Salafist’ movement which began in the early 20th century in response to what
+      was perceived to be the decline of the Muslim world and its subservience to
+      the West.10
+
+13.   The term Salafist comes from the word ‘salaf’, which means predecessor or
+      ancestor. In Islamic terms, ‘salaf’ refers to the first three generations of the
+      Muslim community, who are considered to have led exemplary Muslim lives.
+      The argument of the Salafist movement was that a greater identification with
+      these pious ancestors, adherence to the sources of early Islamic law, and
+      replication of key aspects of that period, including physical appearance, would
+      strengthen and revitalise the Islamic world and eventually allow it to reclaim its
+      former glory.11 Salafist extremists’ views of Jews are often based on
+      interpretations of sources describing the characteristics and conduct of Jewish
+      tribal groups in the Arabian Peninsula in the 7th century. The battle of Khaybar
+      in 629 CE when the early Muslim army under the Prophet Mohammed
+      triumphed over a Jewish tribe has particular resonance.12
+
+
+6
+  Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [16].
+7
+  Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [17].
+8
+  Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [48]-[50].
+9
+  The Hon Anthony Albanese MP, Senator the Hon Penny Wong, the Hon Tony Burke MP,
+Mike Burgess AM, Reece Kershaw APM [press conference],
+https://www.pm.gov.au/media/press-conference-parliament-house-canberra-38, 26 August
+2025, accessed 1 December 2026.
+10
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [10].
+11
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [10] n 2.
+12
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [28].
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                               9
+----- PDF page 12 -----
+14.   Salafist thought and practice represents a more extreme, literalist
+      interpretation of Islam than other forms of the faith, but it exists along a
+      spectrum. At one end of the Salafist spectrum may be a quite ascetic, private
+      practice of the Muslim faith.13 At the other end is the Salafi-Jihadist school that
+      rejects liberal society and all ideological strains of Islam that do not accept the
+      primacy of Salafist belief. In its contemporary form, Salafi-Jihadism separates
+      Muslim identity from national identity and loyalty, creating a transnational,
+      Islamic identity that seeks to advance the aims of the Salafi-Jihadist
+      movement.14
+
+15.   The term ‘jihad’ is from the Arabic root ‘juhud’ and can mean to strive, exert or
+      struggle in a private or a martial sense. Much depends on the context in which
+      the term is used.15 Jihad may represent an individual’s day-to-day struggle to
+      live the life of a good Muslim, or it may apply to an armed and violent
+      undertaking that permits the killing of those opposed to Allah’s path or who are
+      perceived to be oppressing Muslims. The circumstances under which armed
+      jihad is permitted, and who may authorise it, are issues about which there are
+      differences within mainstream Islamic and Islamist extremist thought.16
+
+16.   The use of the term ‘jihad’ to mean religiously ordained violence against non-
+      believers (or ‘kuffar’) has become the widely understood common meaning of
+      the word in Australia. It has been used that way by Australian terrorist
+      offenders who subscribe to an extremist Salafi-Jihadist ideology.17
+
+17.   While Sunni Islamist extremism is antisemitic it is also anti-Christian, anti-Shia,
+      and generally opposed to any other heterodox form of Islam.18 Common
+      themes in the worldview of radical Sunni Islamists include a distrust of Jews,
+      and a belief in a grand global conspiracy in which Christians and Jews are
+      united in their efforts to subjugate Muslims.19
+
+18.   Dr Shanahan identifies three organisations as the principal groups that have
+      promoted Islamist extremism in Australia: Hizb ut-Tahrir, Al Qaida and Islamic
+      State.
+
+19.   Hizb ut-Tahrir is an international organisation that was founded in 1953. It calls
+      for the establishment of a global caliphate to be ruled according to Islamic law
+      (Sharia). Dr Shanahan describes it as a ‘non-violent extremist’ group, that
+      generally uses lectures and conferences to expound its beliefs and goals. Its
+      adherents believe that the Prophet Mohammed favoured ‘clear and open
+
+
+13
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [11].
+14
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [12].
+15
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [13].
+16
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [13].
+17
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [14].
+18
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [27].
+19
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [30], [32].
+
+
+10       Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 13 -----
+       intellectual struggle’ rather than violence to establish Islam and it acts
+       accordingly. They do not believe that peace is possible with Israel as long as
+       Israel occupies any part of Palestine, which is viewed as Islamic land.
+       Generally, adherents of Hizb ut-Tahrir regard Jews, like Christians, as
+       unbelievers who have rejected the Prophet Mohammed’s message for which
+       they will suffer in the fires of hell.20
+
+20.    The Australian Government listed Hizb ut-Tahrir as a prohibited hate group on
+       5 March 2026.21 The Australian Federal Police (AFP) Minister was satisfied
+       that Hizb ut-Tahrir has advocated engaging in conduct constituting a hate
+       crime, and that the prohibition was reasonably necessary to protect the
+       Australian community, or part of it, from social, psychological or physical harm.
+       The minister’s view was based on statements made by Hizb ut-Tahrir praising
+       the Hamas attacks on 7 October 2023 (October 7) and other attacks on
+       Jewish people in the Middle East.22
+
+21.    Al-Qaida is a violent extremist/jihadist group that was proscribed as a terrorist
+       organisation by the Australian Government on 21 October 2002 and has been
+       continuously re-listed as a terrorist organisation since that date.23 Al-Qaida has
+       advocated ‘martyrdom’ attacks against a number of countries, including
+       Australia, because of government and public sentiment in support of the Israeli
+       occupation of Palestine, and the American invasions of Afghanistan and Iraq.24
+       The current leader of Al-Qaida in the Arabian Peninsula, Sa’ad bin Atef al-
+       Awlaki, has said of the Gaza conflict that there ‘are no red lines after what
+       happened and is happening to our people in Gaza’ and that as a result
+       ‘reciprocity is legitimate’.25
+
+22.    Islamic State has undergone a number of name changes since first being
+       listed as a terrorist organisation by the Australian Government under a
+       previous name in 2005. It has also been continuously re-listed as a terrorist
+       organisation under its various names since that date. Islamic State promotes
+       violent jihad not only in the areas of the Middle East over which it exercised
+
+
+
+20
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [19]-[22].
+21
+   Criminal Code Act 1995 (Cth), s 114A.2(1); Criminal Code (Prohibited Hate Group – Hizb
+ut-Tahrir) Regulations 2026 (Cth).
+22
+   Australian Government, https://www.nationalsecurity.gov.au/what-australia-is-
+doing/prohibited-hate-groups/listed-prohibited-hate-groups/hizb-ut-tahrir, Australian National
+Security website, 2026, accessed 2 December 2026. Pursuant to s 114A.2 of the Criminal
+Code Act 1995 (Cth) the AFP Minister means the Minister administering the Australian
+Federal Police Act 1979 (Cth).
+23
+   Criminal Code Act 1995 (Cth), s 102.1(1); Criminal Code Regulations 2002 (Cth) as
+amended by the Criminal Code Amendment Regulations 2002 (No. 2); Criminal Code
+(Terrorist Organisation – Al-Qa’ida) Regulations 2022 (Cth); Exhibit 8-004, Shanahan Report,
+30 July 2026, EWR.5999.0001.0244_R, [23].
+24
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [23].
+25
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [52(f)].
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                                   11
+----- PDF page 14 -----
+      control but in areas where Sharia law has never been practiced.26 It views
+      armed jihad as authorised against ‘the Jews, the Christians, the Rafidah, and
+      the proponents of democracy’. Rafidah are dissenters, and the term is
+      frequently used by Islamic State to refer to Shia Muslims.27
+
+23.   Islamic State believes in a global conspiracy in which Christians and Jews are
+      united in their efforts to subjugate Muslims. The essence of the belief was
+      distilled in the first edition of the group’s English-language online magazine,
+      Dabiq, as follows: ‘the world has divided into two camps’ consisting of ‘the
+      camp of the Muslims and mujahideen everywhere, and the camp of the Jews,
+      the Crusaders, and their allies, and with them the rest of the nations and
+      religion of kufr (disbelief), all being led by America and Russia, and being
+      mobilised by the Jews’.28
+
+24.   Less than two weeks after October 7, Islamic State’s online newsletter an-
+      Naba carried an editorial titled ‘Practical Steps to Fight the Jews’ in which it
+      advocated attacking Jewish neighbourhoods in the United States and Europe,
+      as well as those elements ‘supporting Jewish dominance’ such as ‘Jewish and
+      Crusader embassies’ and Arab and Gulf states who support Israel and the
+      United States.29
+
+
+6.1.2 ‘Hate preachers’
+25.   Some Australian Sunni preachers who propagate an intolerant form of Islam
+      have been followed or ‘liked’ by individuals or groups involved in terrorist
+      offences.30 These individuals are colloquially referred to as ‘hate preachers’.
+      The label has been applied to a range of people who have propagated
+      antisemitic or other hateful views, whether or not their teachings involve an
+      explicit endorsement of violence. The correlation between some followers of
+      ‘hate preachers’ and extremist jihadist activities supports the view that, for
+      some, these preachers act as a way station to more extreme worldviews.31
+      These influencers operate in prayer halls, centres, private homes, or online.32
+      Some overseas extremist preachers have been influential in the radicalisation
+      process for some Australian Salafi-Jihadists, largely through the internet. The
+      most prominent of these, Anwar al-Awlaki, died some years ago. Videos
+
+
+26
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [24]-[25].
+27
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [27] citing Dabiq,
+Issue 7, p 70. Rafidah refers to ‘dissenters’ and is often used by Islamic State to describe
+Shia Muslims.
+28
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [30] citing Dabiq,
+Issue 1, p 10.
+29
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [52(e)].
+30
+   R v Benbrika & Ors [2009] VSC 21; R v Khalid [2017] NSWSC 1365; R v Alqudsi [2016]
+NSWSC 1227; R v Cerantonio & Ors [2019] VSC 284.
+31
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [43].
+32
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [44].
+
+
+12       Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 15 -----
+      available online of his lectures continue to attract followers who go on to
+      engage in terrorist offending.33
+
+26.   Dr Shanahan explains that given the ‘disaggregated nature of the Muslim faith
+      community’, self-proclaimed imams or sheiks with little in the way of formalised
+      religious training may exert extremist influence. Equally, some extremist
+      preachers have undertaken significant religious training and may be more
+      persuasive given their legitimately deeper knowledge. Within a small cohort,
+      extremist preachers propagate a simplistic, binary and conflictual view of the
+      world. At their most dangerous, they present arguments in which violence
+      against others is not only religiously permitted, but obligatory. Dr Shanahan
+      cautions that it is difficult to assess the degree of a preacher’s influence.
+      Simply following or liking a preacher is not determinative of whether a person
+      will become a violent extremist.34
+
+27.   Dr Shanahan identified two venues as meeting places for Islamist extremists in
+      Sydney. Neither are still operating.35 The first was the Al Risalah bookstore and
+      prayer centre in Bankstown, which closed around 2013. Its proprietor was
+      Wissam Haddad, a part-time Islamist preacher who gave three antisemitic
+      lectures in 2023 that were found in a 2025 decision of the Federal Court of
+      Australia to contravene s 18C of the Racial Discrimination Act 1975 (Cth).36
+      Mr Haddad has been associated with the al-Madina Dawah Centre in
+      Bankstown, as its public officer and committee member, which Dr Shanahan
+      also identifies as a venue frequented by people attracted to Islamist extremism.
+      It, too, has now closed. Dr Shanahan did not identify any venues at the present
+      that stand out as centres for the promotion of Islamist extremist ideas.
+
+28.   Other pathways to jihadist radicalisation include fundamentalist and extremist
+      publications. Several contemporary online magazines produced by Al-Qaida
+      and Islamic State have had a wide readership. There are also older, more
+      substantive works written by medieval scholars that have been applied to the
+      contemporary context and have become highly influential among Australian
+      Islamist extremists.37 For example, Australians convicted of Islamist terrorist
+      offences have been influenced by 14th century Sunni scholar Ibn Nuhass’ The
+      Book of Jihad.38
+
+
+33
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [45], [45(a)]. See
+also R v Halis & Ors [2021] VCC 1277; R v Abbass & Ors [2019] VSC 775; R v Shoma
+[2019] VSC 367; Dirani v R [2021] NSWCCA 202; Khalid Sharrouf [2009] NSWSC 1002;
+Omar al-Kutobi &Or [2016] NSWSC 1760; R v Zahab [2019] NSWSC 629; IM v R [2019]
+NSWCCA 107.
+34
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [40]-[42].
+35
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [44(a)].
+36
+   Wertheim v Haddad [2025] FCA 720; (2025) 311 FCR 263.
+37
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [46]-[47].
+38
+   R v Kruezi Supreme Court of Queensland 2018 No 806 (Unreported); R v Musleh (No 5)
+[2018] NSWSC 1927.
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                              13
+----- PDF page 16 -----
+29.   Since the defeat of its territorial ambitions in 2019, Islamic State has sought to
+      exploit global events in its propaganda. This has extended to the conflict in
+      Gaza notwithstanding that Islamic State has been hostile to Hamas because of
+      the latter’s nationalist focus and relationship with Iran.39
+
+30.   The problem of Islamist extremism is real. As Dr Shanahan points out, the fact
+      that a decade or so ago hundreds of Islamist extremists travelled from Australia
+      to Syria and Iraq to join Salafi-Jihadist groups that had called for attacks against
+      Australia, and that many more have been convicted of terrorist offences,
+      including plots to attack their fellow citizens, is unprecedented in our history.
+
+31.   Determining the degree to which ‘hate preachers’ or radical Islamist scholars
+      are influential can be difficult. The fact that a person follows or likes a preacher
+      on social media does not reliably point to whether the individual will mobilise to
+      violence. The influence of extremist preaching or writings may only become
+      apparent after an attack, or a departure to fight overseas, has occurred.40
+
+32.   While the capacity of ‘hate preachers’ to mobilise others towards jihadist violence
+      may wax and wane in association with overseas events, there can be no doubt of
+      the continuing threat that these individuals pose. A difficulty in combatting their
+      influence is that Islam is a non-hierarchical religion and its tenets are contestable.
+      Without any central authority responsible for qualifying or licensing Muslim
+      preachers, it is not presently possible to stop individuals from gaining a platform
+      and presenting themselves as knowledgeable Islamic scholars.41
+
+33.   Sheikh Shadi Alsuleiman, President of the Australian National Imams Council
+      (ANIC) would like to see the Tertiary Education Quality and Standards Agency
+      approve the establishment of a higher education provider that delivers tertiary
+      religious training for Muslim scholars in Australia. In his view:42
+             We see the need of having Australian-born Imams and religious leaders – and I
+             use the word religious leaders because we also accommodate for female
+             religious leaders – that can teach Australian-born Muslims, who connect to
+             their mindset by preserving the classical and traditional understanding of
+             [Islam] within an Australian context. One of the challenges we see with Imams
+             who come [from] overseas, who are trying their best to accommodate for the
+             community, is that there is a big gap of understanding of the Australian context
+             and the language.
+
+34.   The burden of Sheikh Alsuleiman’s evidence and the evidence of Dr Ali
+      Alsamail, a director of the Shia Muslim Council of Australia, is that the Sunni
+      and Shia communities comprise many who are first and second generation
+
+
+
+
+39
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [52(d)].
+40
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [42].
+41
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [68].
+42
+   Transcript, 7/8/2026, S Alsuleiman, pp 144:42-145:2.
+
+
+14       Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 17 -----
+      Australian born and whose religious faith needs to be fostered in a
+      contemporary Australian context.43
+
+35.   Australia’s intelligence and law enforcement agencies are aware of the threat
+      posed by Islamist extremists. They have taken, and continue to take,
+      measures to mitigate the risk. It is important to appreciate that the Muslim
+      community is key to identifying extremist elements to the authorities. Members
+      within the community understand the venues that their members attend and
+      who is speaking at them, what circles of learning are developing and from
+      whom people are taking instructions. They can also verify what qualifications
+      preachers do or do not possess and provide or refuse to provide them with a
+      venue as appropriate.44
+
+36.   Australia’s Special Envoy to Combat Islamophobia, Aftab Malik, emphasises
+      that in responding to the challenge of Islamist extremism:45
+             authorities must avoid over-securitising Muslim communities through policies,
+             legislation and policing that contribute to fear and suspicion of Muslim
+             Australians. Doing so will also undermine the trust that effective counter-
+             terrorism depends on. When communities feel profiled and surveilled, they stop
+             talking to police. They stop sharing information. The intelligence environment
+             decays, and the security outcome is worse, not better.
+
+37.   The evidence before the Commission demonstrates the force of these
+      comments. As discussed in Chapter 19, efforts to counter violent extremism in
+      the United Kingdom were seriously undermined 20 years ago because the
+      initial iteration of the United Kingdom’s Prevent program focused exclusively
+      on British Muslim communities.
+
+
+6.1.3 Distinguishing Islamist extremism from Islam
+38.   The Salafist school of thought, even understood as a spectrum of ideas and
+      practice, is very much a minority within Australian Sunni Islam. The large
+      majority of Sunni Muslims in Australia do not adhere to Salafist practices.
+      Those who support Salafi-Jihadism are a further minority within the minority
+      Salafist community.46 Similarly, those who adopt a Shia Islamist extremist
+      ideology are not representative of Australian Shia Muslims, who are
+      themselves a minority within Australian Islam.
+
+39.   There is no doubt that Islamist extremism is a driver of antisemitism in
+      Australia. Islam itself, in the way it is understood and practised by the
+
+
+43
+   Transcript 7/8/2026, S Alsuleiman, p 143:13-20; Transcript 10/8/2026, A Alsamail,
+pp 295:45-296:6.
+44
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [74].
+45
+   Submission of Australia’s Special Envoy to Combat Islamophobia, Aftab Malik, 28 June
+2026, SUB.5000.0001.6279, 0001.
+46
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [11], [15].
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                                      15
+----- PDF page 18 -----
+       overwhelming majority of Muslims, is not. The vast majority of the Muslim
+       population in Australia practise their faith while living without difficulty in a
+       secular liberal society.47 Sheikh Alsuleiman stated his view of Islamic State,
+       describing it to the Commission as ‘a terrorist, dangerous organisation’ and its
+       supporters as ‘the enemy of … humanity, including Muslims’.48 Mr Malik told
+       the Commission that Islamist terrorists ‘stain humanity and stand in stark
+       opposition to the core values of Islam, representing twisted, inhumane
+       violence, rather than the belief of nearly 2 billion Muslims’.49
+
+40.    It should be uncontroversial that Islamist/jihadist extremism is a perversion of
+       Islam. Nonetheless, the Commission received submissions which suggested
+       that the problem lies with Islam and not with the small number of malcontents
+       who carry out terrorist violence in its name. The submissions relied on
+       passages from the Quran and hadiths that speak of violence towards Jews
+       and refer to Jews in highly derogatory terms.50 Elsewhere, the Quran
+       acknowledges Jews and Christians as ‘People of the Book’, according them
+       privileges not accorded to other non-Muslim religious communities in lands
+       under Muslim control.51 It should go without saying that a religious text dating
+       to the 7th century can be mined for verses said to encourage ruthless violence,
+       bigotry and misogyny at scale by those seeking to disparage its adherents. So,
+       too, can the Old Testament. In practice, all three Abrahamic faiths, in common
+       with the other great religions of the world, teach their followers many of the
+       same ethical values that enable societies to flourish: to feed the hungry, care
+       for the sick, look after one’s neighbour and perform charitable works.
+
+41.    Commentary linking terrorism to Islam, as opposed to Islamist extremism, is
+       wrong and provocative and can fuel hatred and prejudice towards Muslims
+       seriously undermining our multicultural society. Muslim leaders and
+       communities have been and continue to be subjected to serious and
+       unacceptable abuse and Islamophobia as a result of being held collectively
+
+
+47
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [9].
+48
+   Transcript, 7/8/2026, S Alsuleiman, p 158:36-39.
+49
+   Submission of Australia’s Special Envoy to Combat Islamophobia, Aftab Malik, 28 June
+2026, SUB.5000.0001.6279, 0012.
+50
+   Submission of Gregory Baker, 6 April 2026, SUB.0001.0001.1291; Anonymous
+submission, 23 March 2026, SUB.0001.0001.0726, 0006; Submission of Po Shen Wong,
+1 May 2026, SUB.0001.0001.7130; Confidential submission, 25 May 2026,
+SUB.0001.0002.6162, 0000-0001; Submission of Dean Troth, 14 June 2026,
+SUB.0001.0003.4879, 0001, citing Durie, M Islamic Antisemitism Conflict, Middle East
+Quarterly, 2022, at 29; Submission of Australian Christian Lobby, 12 June 2026,
+SUB.0001.0003.1576, 0002, 0005.
+51
+   In the Middle Ages Jews living in land controlled by Muslims were dhimmis, or protected
+peoples, they were permitted to practise Judaism, albeit they were subject to various legal
+and social disabilities. See Cohen, M Under Crescent and Cross: The Jews in the Middle
+Ages, Princeton University Press, Reissue with new introduction and afterword (2008), at
+p 28, Cohen agrees with Bernard Lewis’ assessment that ‘in Islamic society hostility to the
+Jew is nontheological … it is rather the usual attitude of the dominant to the subordinate’.
+
+
+16       Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 19 -----
+      responsible for the rhetoric and activities of Islamist extremists who do not
+      represent Islam.52
+
+42.   In the absence of a body to licence or dis-endorse individuals who claim to
+      have religious authority, it can be ‘difficult for non-Muslim Australians to
+      understand who speaks for the Muslim community, and why extremist
+      preachers are still allowed to operate under the guise of providing religious
+      instruction or guidance’.53 This makes it important for Muslim leadership not to
+      miss opportunities to speak out publicly against inflammatory rhetoric.
+
+
+6.1.4 8 October 2023 speech in Lakemba, Sydney
+43.   The Commission received evidence concerning a speech made by Sheikh
+      Ibrahim Dadoun in Lakemba, Sydney, on the evening of 8 October 2023, the
+      day after the Hamas attacks on Israel.
+
+44.   Sheikh Dadoun addressed an assembly of what appeared to be predominantly
+      young men in a street in Lakemba in the following terms:54
+             UNKNOWN SPEAKER: I’d like to introduce our second speaker now, our dear
+             respected guest, our brother, Sheikh Ibrahim Dadoun, inshallah.
+
+             …
+
+             SHEIKH DADOUN: I’m smiling. I’m smiling and I’m happy. I’m elated. It’s a day
+             of courage. It’s a day of happiness.
+
+             CROWD: Allahu Akbar.
+
+             SHEIKH DADOUN: It’s a day of pride.
+
+             CROWD: Allahu Akbar.
+
+             SHEIKH DADOUN: It’s a day of victory.
+
+             CROWD: Allahu Akbar.
+
+             SHEIKH DADOUN: This is the day –
+
+             CROWD: Allahu Akbar.
+
+             SHEIKH DADOUN: - we’ve been waiting for.
+
+             CROWD: Allahu Akbar.
+
+             SHEIKH DADOUN: 75 years.
+
+
+
+
+52
+   Submission of Australia’s Special Envoy to Combat Islamophobia, Aftab Malik, 28 June
+2026, SUB.5000.0001.6279, 0002, 0013.
+53
+   Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [67].
+54
+   Exhibit 8-073, Transcript of Recording of Speech made by Ibrahim Dadoun on 8 October
+2023, 7 August 2026, RCD.5999.0001.0090, 0001-0003.
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                                     17
+----- PDF page 20 -----
+         CROWD: Allahu Akbar.
+
+         SHEIKH DADOUN: 75 years of occupation. 15 years of blockade. What
+         yesterday happened was the first time our brothers and sisters broke through
+         the largest prison on earth.
+
+         CROWD: Allahu Akbar.
+
+         SHEIKH DADOUN: Allahu Akbar. (Indistinct). This brings pride to the heart.
+
+         UNKNOWN SPEAKER: Takbir.
+
+         CROWD: Allahu Akbar.
+
+         SHEIKH DADOUN: This brings joy to the heart.
+
+         CROWD: Allahu Akbar.
+
+         SHEIKH DADOUN: My brothers and my sisters, the Prophet Ali (Arabic
+         spoken). Whomever you sees a bad action or something evil or corrupt, let him
+         change it with his hand. If he cannot do that, then with his tongue. And if he
+         cannot do that, then at the very least, in his heart where you and I, standing in
+         Australia, we’re supporting our brothers and sisters in Palestine.
+
+         UNKNOWN SPEAKER: We (Arabic spoken) we all stand!
+
+         CROWD: We (Arabic spoken) we all stand!
+
+         UNKNOWN SPEAKER: (Arabic spoken) hand in hand!
+
+         CROWD: (Arabic spoken) hand in hand!
+
+         SHEIKH DADOUN: Your job - your job, my brothers and my sisters in Islam, is
+         that you show your support through making du’a’ to Allah (Arabic spoken)
+         sincere du’a’. I don’t want any single one of you tonight to go to sleep unless
+         you turn to Allah and you call upon him and you say Ya Rabb.
+
+         CROWD: Ya Rabb.
+
+         SHEIKH DADOUN: Bring joy to our hearts. Talk to him with a sincere heart
+         and call upon him (indistinct). Your second job is that now there is a barrage of
+         media confrontation that are trying to skew the image of our brothers and
+         sisters. Your job is to clear this. Your job is to use your hikmah and your
+         wisdom. Your job is to speak against this corruption. No, our brothers and
+         sisters who are fighting are not there so they can kill. They are there to liberate
+         themselves.
+
+         CROWD: Takbir. Allahu Akbar. Takbir. Allahu Akbar. Takbir. Allahu Akbar.
+
+         SHEIKH DADOUN: Their land was taken away from them. Their homes were
+         destroyed. Their children were killed. For generations. And what do you
+         expect? It didn’t happen by itself. It didn’t happen on its own. It didn’t come out
+         of a vacuum. My brothers and my sisters, Palestine will be free. On the hands
+         of the Muslims, any time we seek our victory from other than then Allah, then
+         Allah will make us the lowest of the low.
+
+         UNKNOWN SPEAKER: Allahu Akbar.
+
+
+
+
+18   Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 21 -----
+             SHEIKH DADOUN: The United Nations General Assembly in 1982 mentions
+             that Palestine has the right to armed resistance and all we hear today is that
+             they’re not allowed to do this? Why? Because the United Nations is nothing but
+             a tool.
+
+             CROWD: Takbir. Allahu Akbar. Takbir. Allahu Akbar. Takbir. Allahu Akbar.
+
+             SHEIKH DADOUN: Turn to Allah. Beseech Allah. Call for his help. Call to
+             Allah. Ya Rabb. These are our moments. Ya Rabb, we need you. Ya Rabb,
+             give us victory. I call upon every single one of you, my brothers and my sisters,
+             not to sleep the night unless you make a sincere du’a’ (Arabic spoken).
+
+45.   Sheikh Dadoun is a Muslim imam and has been a member of ANIC since
+      2020.55 He has held executive roles within ANIC, including as a director from
+      1 August 2022 to 13 October 202456 and, at least until 8 October 2023, he
+      actively attended ANIC engagements with other faith, cultural and wider
+      Australian communities.57
+
+46.   ANIC was established as a voluntary body in 2006 to represent imams, Islamic
+      scholars and shaykhahs (female Islamic scholars) throughout Australia. It is a
+      registered company.58 It has a complaints handling function with respect to the
+      conduct of its members. This includes disciplinary proceedings that may result
+      in sanctions and, ultimately, in expulsion.59
+
+47.   Sheikh Alsuleiman told the Commission that Sheikh Dadoun gave the public
+      address on 8 October 2023 without ANIC’s knowledge, approval, or
+      forewarning.60 He said that the contents of Sheikh Dadoun’s speech did not
+      represent ANIC’s position and that ANIC did not adopt, endorse or approve
+      Sheikh Dadoun’s language.61
+
+48.   ANIC did not receive any formal complaint about the speech, but it became
+      aware of it through the media. It took steps to raise concerns with Sheikh
+      Dadoun about the language used and how members of the wider Australian
+      community might reasonably understand the comments in the context of
+      heightened grief, fear and sensitivity at the time, and the potential effect on
+
+
+
+55
+   Transcript, 7/8/2026, S Alsuleiman, p 148:28-31; Exhibit 8-011, Statement of Shadi
+Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R, 0013.
+56
+   Exhibit 8-463, ASIC Current & Historical Company Extract of Australian National Imams
+Council Limited ACN 122 669 318, extracted 6 August 2026 at 3:35 PM AEST,
+RCD.5999.0001.0085, 0003-0004.
+57
+   Transcript, 7/8/2026, S Alsuleiman, p 148:33-43; Exhibit 8-011, Statement of Shadi
+Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R, 0013.
+58
+   Exhibit 8-011, Statement of Shadi Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R.
+59
+   Exhibit 8-011, Statement of Shadi Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R,
+0010-0012.
+60
+   Transcript, 7/8/2026, S Alsuleiman, pp 149:13-17, 149:31-34; Exhibit 8-011, Statement of
+Shadi Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R, 0013, 0014.
+61
+   Transcript, 7/8/2026, S Alsuleiman, pp 149:36-39, 151:42-45; Statement of Shadi
+Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R, 0014.
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                                         19
+----- PDF page 22 -----
+      social harmony.62 Sheikh Alsuleiman was not present at the 8 October 2023
+      assembly in Lakemba. He was, however, directly involved in the process of
+      engaging with Sheikh Dadoun in the aftermath of his speech.63
+
+49.   On 9 October 2023, at the behest of ANIC, Sheikh Dadoun posted a message
+      on Facebook.64 In that message, he wrote that he was ‘disappointed and
+      distressed’ that he had been ‘misquoted’ and claimed that his ‘message’ had
+      been ‘misrepresented by sections of the media’. He stated that ‘at no stage did
+      [he] express any support for, nor refer to, the loss of lives on any side’. Sheikh
+      Dadoun went on to say that references in his speech to ‘smiling’ and being
+      ‘happy’ and ‘elated’ were ‘only to the fact of the Palestinian people breaking
+      the blockade after 16 years of grave suffering’. He added that he ‘made no
+      reference to the killing of innocent people’ and did ‘not condone [or] celebrate
+      the killing of innocent people from any side, particularly women and children’.
+      Sheikh Dadoun ended his message with the following words: ‘The Palestinian
+      people have suffered for too long. FREE. FREE. PALESTINE’.
+
+50.   On 12 October 2023, ANIC and a number of other Muslim associations issued
+      a ‘Joint Statement by Australian Muslims to Speak Up and End the Double
+      Standards in the Commentary on Palestine’ (Joint Statement).65 ANIC did not
+      have a role in authorship of the statement but the ANIC board approved its
+      release and the use of ANIC’s logo on the document recording the
+      statement.66 The Joint Statement included the following:67
+             17. Celebrating the loss of innocent life, wherever and whoever that may be, is
+             deplorable. It is regrettable that certain media outlets and politicians took the
+             words of an Imam entirely out of context from his speech at Lakemba on
+             Sunday, 8 October 2023. Throughout his entire speech, the Imam makes no
+             reference to innocent lives lost. He solely highlights Palestinians breaking free
+             from the Israeli blockade that has imprisoned them for 16 years.
+
+             18. At no point does the Muslim community embrace, accept or support the
+             loss of innocent life. Unfortunately, the media failed to report his concluding
+             remarks, which provided the necessary context: ‘…because this is the first time
+             that Palestinians have broken free from the largest open-air prison on earth.’
+
+             19. At no point does the Imam embrace, accept or support the loss of innocent
+             life. Unfortunately, the media failed to report his concluding remarks, which
+             provided the necessary context: ‘...because this is the first time that
+             Palestinians have broken free from the largest open-air prison on earth.’
+
+
+
+
+62
+   Exhibit 8-011, Statement of Shadi Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R,
+0013, 0014; Transcript, 7/8/2026, S Alsuleiman, p 152:1-23.
+63
+   Transcript, 7/8/2026, S Alsuleiman, p 152:6-13.
+64
+   Exhibit 8-012, Annexures to Statement of Shadi Alsuleiman, 31 July 2026,
+ANIC.8999.0001.0001, 0069.
+65
+   Exhibit 8-014, Joint Media Release, 12 October 2023, RCD.5999.0001.0087.
+66
+   Transcript, 7/8/2026, S Alsuleiman, p 155:25-41.
+67
+   Exhibit 8-014, Joint Media Release, 12 October 2023, RCD.5999.0001.0087, 0002.
+
+
+20       Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 23 -----
+              20. We deplore the media coverage and the rhetoric used to incite anti-
+              Palestinian sentiments.
+
+51.    Sheikh Dadoun was not called to give oral evidence to the Commission. Both
+       Counsel Assisting and Sheikh Dadoun made written submissions about the
+       speech and how it would have been understood by those who heard it.
+
+52.    During his evidence, Sheikh Alsuleiman was asked to address his
+       understanding of the contents of Sheikh Dadoun’s speech. He acknowledged
+       that it was possible that those in the crowd listening to the speech might have
+       understood Sheikh Dadoun was expressing pride and happiness in the violent
+       attacks on Israeli citizens in southern Israel.68
+
+53.    Dr Shanahan was provided with and viewed a video excerpt from the
+       8 October 2023 speech that the ABC published on 9 October 2023.69 At the
+       time that he gave evidence, he had not had access to the full transcript of
+       Sheikh Dadoun’s remarks.
+
+54.    Dr Shanahan was asked whether, in his opinion, the comments of Sheikh
+       Dadoun were capable of encouraging extremist ways of thinking:70
+              MS HEGER SC: And having regard to the context in which those comments
+              were made and his subsequent statement, do you have a view on whether
+              comments of the kind he made on 8 October are capable of having the effect,
+              whether intended or not, of encouraging extremist ways of thinking?
+
+              DR SHANAHAN: Yes. When I saw that video, the first thing I think to myself is,
+              if you’re a religious leader of any sort, and you would have seen video of the
+              attack on October 7 and all those innocent people who were killed and the
+              people who were breaching the border fence were, you know, fighting-aged
+              males going there with really one intent, and to call that a victory, I don't think
+              anybody who's any kind of community leader, let alone a religious leader,
+              should be doing anything other than condemning attacks against civilians. …
+
+55.    Dr Shanahan also gave evidence about the subsequent statement on
+       Facebook. He said that if someone who purports to be a religious leader
+       normalises behaviour in a speech, a later suggestion of having been
+       misinterpreted is too late because the message is already out. In his view:71
+              The strength of your message is standing in front of that crowd at Lakemba and
+              condemning the actions of the terrorists who attacked on that day. So it
+              showed extremely poor leadership from a purported community leader, but
+              certainly from somebody who has a religious connection with religious groups,
+              that’s - I found that abhorrent.
+
+
+
+68
+   Transcript, 7/8/2026, S Alsuleiman, pp 150:4-151:40.
+69
+   Transcript, 5/8/2026, R Shanahan, pp 78:2-7. See video embedded in G Coote, ‘Pro-
+Palestinian rally at Lakemba in Sydney criticised for “celebration” of attacks on Israel’, ABC,
+9 October 2023, accessed August 2026.
+70
+   Transcript, 5/8/2026, R Shanahan, pp 78:41-79:6.
+71
+   Transcript, 5/8/2026, R Shanahan, p 79:11-15.
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                                            21
+----- PDF page 24 -----
+56.   Dr Shanahan explained his reference to a potential normalising effect. He said
+      that talking about violence as a ‘victory’ normalises its use and, in the context
+      an audience on social media, it ‘points to a much more extreme Salafist
+      jihadist movement’.72 That is, the use of violence ‘doesn’t seem so strange if
+      religious preachers are saying they’re happy about the use of violence rather
+      than condemning the use of violence’.73 Sheikh Alsuleiman agreed that Sheikh
+      Dadoun should not have made the comments he did on 8 October 2023.74
+
+57.   Sheikh Dadoun accepted that members of the Jewish community were
+      frightened, grieving and in pain in the days after October 7, and that some who
+      heard about his speech were distressed by it. He submitted that the pride and
+      happiness he expressed were in reference to the ‘breaching of the blockade,
+      the end, however momentary, of a closure regime that had lasted sixteen
+      years’. He said that his words did not extend to the ‘killing of civilians’, which
+      he characterised as a ‘separate act’. He pointed to his statement that ‘brothers
+      and sisters who are fighting’ were ‘not there so they can kill’, but ‘there to
+      liberate themselves’, and he pointed to his Facebook post of 9 October 2023 in
+      which he clarified that his expression of happiness and elation were in
+      reference to the breaking of the long-running blockade.
+
+58.   Counsel Assisting submitted that a reasonable listener would have understood
+      Sheikh Dadoun’s expression of pride and happiness as encompassing the
+      deadly acts of the day before involving the killing more than 1,100 people,
+      most of them Israeli civilians.
+
+59.   Relevant context in considering how the speech would likely have been
+      understood is that it was made just one day after the attacks, at a time when
+      many Jewish Australians were still processing the news and were not to know
+      whether family members or friends in Israel were alive or dead. The
+      expression of happiness, pride or elation referable to the events of October 7
+      was likely to be understood by Jewish Australians as an endorsement of the
+      violence inflicted upon Israelis. The relevant context also includes the Israeli
+      blockade of Gaza and its Palestinian population, as well as what Sheikh
+      Dadoun describes as the ‘intergenerational trauma carried by many in the
+      Palestinian and broader Arab and Muslim communities in Australia’, who have
+      ‘grapple[d] with the lived, generational experience of watching one’s people
+      endure displacement, siege and loss’.75
+
+60.   On 8 October 2023, it can fairly be assessed that emotions were running high
+      within the Australian Jewish community, and in parts of the Muslim community,
+
+
+
+72
+   Transcript, 5/8/2026, R Shanahan, p 79:22.
+73
+   Transcript, 5/8/2026, R Shanahan, p 79:21-28.
+74
+   Transcript, 7/8/2026, S Alsuleiman, p 154:3-16.
+75
+   Exhibit 8-067, Submission in Response to Dr Shanahan Evidence (I. Dadoun), 10 August
+2026, SUB.5000.0001.6342, [13].
+
+
+22       Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion
+----- PDF page 25 -----
+         particularly those with close links to Palestinians. It was evident that ill-judged
+         words from religious leaders might carry significant influence, including in
+         shaping perceptions of the attacks.
+
+61.      As Dr Shanahan explained, imams and sheikhs are viewed within their
+         communities as religiously learned and deserving of respect. Dr Shanahan is
+         right to consider that a religious leader who associates an outbreak of violence
+         such as this one with happiness and elation is likely to be understood, rightly
+         or wrongly, as tacitly approving the use of violence against civilians to achieve
+         perceived legitimate ends. Leaders in Sheikh Dadoun’s position must be
+         cognisant of the potential for their words to influence members of their religious
+         communities and undermine our multicultural society.
+
+62.      It is true that Sheikh Dadoun referred to unspecified ‘brothers and sisters’ who
+         were ‘fighting’ and were ‘not there so they can kill’, but rather ‘there to liberate
+         themselves’. The reality, however, is that the Hamas fighters and other jihadists
+         who breached the barrier between Gaza and Israel did go on to kill civilians
+         indiscriminately and that fact would have been known to Sheikh Dadoun’s
+         audience even as early as 8 October 2023. Sheikh Dadoun’s rhetorical question
+         ‘And what do you expect?’ was apt to be understood by at least some listeners
+         as suggesting that the violence of October 7 was a justified and predictable
+         response to Palestinians’ pent-up grievances and suffering.
+
+63.      Sheikh Dadoun’s words had the potential to radicalise or inflame some
+         sections of the Muslim community, at least against Israel, and to normalise
+         violence against civilians in pursuit of the cause of Palestinian liberation.
+         Sheikh Dadoun’s clarifying remarks in his Facebook post of 9 October 2023
+         were insufficient to neutralise that radicalising or inflammatory effect. So, too,
+         was the Joint Statement inadequate to do so. This is not to say that ANIC bore
+         a responsibility to answer for Sheikh Dadoun’s remarks. However, once ANIC
+         decided to lend its name to the Joint Statement and offer a defence of Sheikh
+         Dadoun’s speech, it assumed a responsibility to consider how those words
+         were apt to be understood by listeners, and to address its response
+         accordingly. The Joint Statement could and should have made clear that it did
+         not endorse Sheikh Dadoun’s statements, without imputing to him any
+         intention to convey that the killing of civilians was justified.
+
+
+6.1.5 Muslim leadership
+64.      There are a number of bodies that represent elements of the Australian Sunni
+         community, with some larger associations representing a number of
+         organisations. To some extent, there is competition for influence. Indeed, the lack
+         of hierarchy and centralised authority is a constitutive feature of Sunni Islam.76
+
+
+76
+     Exhibit 8-004, Shanahan Report, 30 July 2026, EWR.5999.0001.0244_R, [66]-[67].
+
+
+Chapter 6. Drivers of antisemitism and violent extremism                                   23
+----- PDF page 26 -----
+65.   Nevertheless, as Sheikh Dadoun’s speech demonstrates, there can be harm
+      done when mainstream Sunni leadership does not publicly exert its influence.
+      It is desirable for Muslim representative bodies to have processes, as ANIC
+      does, to receive complaints about their members, assess and investigate
+      concerns, and take formal responsive action, up to and including termination of
+      membership.77
+
+66.   The question of how Muslim leadership responds to inflammatory rhetoric by
+      preachers that falls short of criminality presents difficulties. A punitive
+      approach, imposing some form of sanction on the individual, such as excluding
+      them from the relevant community, may be counterproductive.
+
+67.   Sheikh Alsuleiman explained:78
+             our philosophy is that we believe that including our Imams, even when they
+             make mistakes or serious mistakes and guiding them through those mistakes
+             and keeping them within the fold of ANIC is a lot more healthier and helpful for
+             the organisation, for the individual and for the community …
+
+             We do believe that religious leaders have a responsibility in their rhetoric and
+             narrative, and when we sought cooperation from an individual of concern, then
+             we would like to keep these people within the fold of the Australian National
+             Imams Council.
+
+68.   In some cases, there may be good reason to adopt this approach, so that the
+      individual can be counselled, exposed to moderating influences, and
+      constrained by the institutional structures that exist. The appropriate response
+      in each case depends on all the circumstances.
+
+69.   There is a degree of alignment between Sheikh Alsuleiman’s observations and
+      Dr Shanahan’s view that in considering legal and regulatory approaches to
+      address Islamist extremism, it may be preferable to:79
+             [allow] this more radical fringe to operate in spaces or in relatively public
+             spaces… [because] you get a much better understanding of who is following
+             those particular preachers. So it is better, from a security sense, because you
+             can monitor what’s happening better than if they’re completely underground.
+
+70.   Dr Shanahan referred to the need for a ‘balancing act’ in relation to speech
+      which is radical but not violent, and ‘doesn’t breach hate speech elements of
+      the law’.80 Of course, where speech does breach the law, the police need to
+      act. And where organisations are in receipt of government funding, it may be
+      appropriate to impose conditions that enable the withdrawal of funding where
+
+
+
+77
+   Exhibit 8-011, Statement of Shadi Alsuleiman, 31 July 2026, STAT.8999.0001.0613_R,
+0008-0012.
+78
+   Transcript, 7/8/2026, S Alsuleiman, p 154:26-39.
+79
+   Transcript, 5/8/2026, R Shanahan, at p 82:9-18.
+80
+   Transcript, 5/8/2026, R Shanahan, at p 82:20-22.
+
+
+24       Final Report – Volume 2 – Royal Commission on Antisemitism and Social Cohesion

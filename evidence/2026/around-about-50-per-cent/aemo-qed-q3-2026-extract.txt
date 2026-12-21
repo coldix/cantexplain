@@ -1,0 +1,19 @@
+AEMO Quarterly Energy Dynamics Q3 2026, extract
+Source: https://www.aemo.com.au/-/media/files/major-publications/qed/2026/qed-q3-2026.pdf (downloaded 21 Dec 2026; full PDF 3.9 MB, 90 pages, not committed)
+
+(1600 hrs to 2100 hrs) than households with rooftop solar alone. Along with milder conditions and increasing daytime
+load shifting, this contributed to lower evening peak operational demand across the NEM.
+
+Renewables generated a record Q3 output share despite weaker wind conditions
+•
+
+Renewable generation supplied a record Q3 share of 44.3% of NEM generation, up from 41.8% in Q3 2025. Grid-scale
+solar generation increased by 512 MW (+30%) to a new Q3 high of 2,211 MW, while hydro generation increased by
+209 MW (+15%) to 1,572 MW, more than offsetting a 280 MW (-6.0%) decline in wind generation.
+
+
+This section focuses on changes in electricity generation by fuel type, with batteries and pumped hydro considered
+separately in Section 2.4 as storage rather than primary generation. In Q3 2026, total electricity generation16 across the
+NEM averaged 25,861 MW, increasing by 396 MW from Q3 2025 (Figure 29). Renewable energy sources17 comprised 44.3%
+of total generation, a new Q3 high, and an increase from 41.8% in Q3 2025.
+Figure 29
